@@ -1,5 +1,5 @@
 {
-  "version": "1.0.183",
+  "version": "1.0.184",
   "hotlines": [
     {
       "Hotline": "BFP",
@@ -33,6 +33,20 @@
     }
   ],
   "advertisements": [
+    {
+      "id": "fb-751559508033473_122202128888935139",
+      "title": "The countdown to a magical Christmas celebration begins!",
+      "description": "The countdown to a magical Christmas celebration begins!\n\nGet ready, Titayanons! Join us as we welcome Telma as our special guest for the much-awaited Lights On Celebration this December 2, 2026, at the Titay Municipal Park!\n\nSee you, Telma! See you, Titayanons!\nDaghang salamat, Mayor DONRIO Martinez, for making this celebration more special for everyone!\n\nDasig Titay with Mayor Donrio!\n\n#DASIGTITAY",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-751559508033473_122202128888935139.jpg",
+      "targetUrl": "https://www.facebook.com/122185088246935139/posts/122202128888935139"
+    },
+    {
+      "id": "fb-751559508033473_122202094298935139",
+      "title": "BRINGING THE JOY & GLOW TO EVERY TITAYANON!",
+      "description": "BRINGING THE JOY & GLOW TO EVERY TITAYANON!\n\nThe most wonderful time of the year is here, and we are ready to welcome the Christmas season with joy, love, and togetherness!\n\nJoin us for the much-awaited Pasko sa Titay Lights-On Ceremony and Grand Fireworks Display on December 2, 2026, at 6:00 PM at the Titay Municipal Park.\n\nWitness the beauty of our Christmas decorations as we light up the park and celebrate this special season with a spectacular fireworks display. May this celebration bring smiles, create beautiful memories, and remind us of the true spirit of Christmas.\n\nDaghang salamat, Mayora DONRIO Martinez-Castillo, for making this celebration possible and for your continued efforts to bring the joy, warmth, and magic of Christmas to every Titayanon. Through your thoughtfulness and generosity, you continue to make this season more special for our community.\n\nLet us come together as one community and make this Christmas season brighter and more meaningful!\n\nSee you there, Titayanons!\n\nPasko sa Titay 2026\nBringing the Joy & Glow to Every Titayanon!\n\n#DASIGTITAY",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-751559508033473_122202094298935139.jpg",
+      "targetUrl": "https://www.facebook.com/122185088246935139/posts/122202094298935139"
+    },
     {
       "id": "fb-751559508033473_122201624516935139",
       "title": "Time Check 9:04 PM.❤️",
