@@ -1,3 +1,7 @@
 {
-  "announcedVersionCode": 316
+  "announcedVersionCode": 316,
+  "candidate": {
+    "versionCode": 317,
+    "firstSeenAt": 1796349419498
+  }
 }
