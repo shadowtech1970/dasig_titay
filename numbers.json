@@ -1,5 +1,5 @@
 {
-  "version": "1.0.189",
+  "version": "1.0.190",
   "hotlines": [
     {
       "Hotline": "BFP",
@@ -33,6 +33,13 @@
     }
   ],
   "advertisements": [
+    {
+      "id": "fb-751559508033473_122202970892935139",
+      "title": "Titay Municipal Park at night.🤍",
+      "description": "Titay Municipal Park at night.🤍\n\nCredits: Kaisar \n\n#DASIGTITAY",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-751559508033473_122202970892935139.jpg",
+      "targetUrl": "https://www.facebook.com/122185088246935139/posts/122202970892935139"
+    },
     {
       "id": "fb-751559508033473_122202809012935139",
       "title": "Fresh!❤️",
@@ -203,6 +210,96 @@
     }
   ],
   "newsArticles": [
+    {
+      "id": "fb-pnp-101676331183641_1737923735010552",
+      "title": "PNP: GOOD DEEDS",
+      "summary": "PNP: GOOD DEEDS \n\nSharing kindness! Personnel of Titay MPS continue to extend care and assistance to the community through simple acts of generosity, strengthening the bond between the police and the people.\n\nLet us all be reminded that kindness is contagious. Never hesitate to lend a helping hand, share what we have, and make a difference in someone's life. Together, let us build a community where compassion and kindness always prevail!\n\n#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman\n#ToServeandProtect",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-pnp-101676331183641_1737923735010552.jpg",
+      "publishedDate": "2026-12-05T05:21:53+0000",
+      "fullContentUrl": "https://www.facebook.com/1621772776625649/posts/1737923735010552",
+      "source": "PNP Titay"
+    },
+    {
+      "id": "fb-bfp2-1002128899657876_122130446325081011",
+      "title": "SUPPORTING LOCAL BUSINESSES, PROMOTING SAFETY: TITAY MFS VISITS ARTEMIO’S HERIT…",
+      "summary": "SUPPORTING LOCAL BUSINESSES, PROMOTING SAFETY: TITAY MFS VISITS ARTEMIO’S HERITAGE ECOFARM\n\nTitay Municipal Fire Station, headed by SFO4 Neil P Siaron, visited and promoted a local café and conducted a fire safety assessment at Artemio’s Heritage Ecofarm as part of the Bumbero Tourist Officer initiative under the Oplan Ligtas Pamayanan (OLP) Program. The activity aimed to support local tourism and businesses while checking the establishment’s fire protection measures and identifying potential fire hazards to help ensure the safety of its staff and visitors.",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp2-1002128899657876_122130446325081011.jpg",
+      "publishedDate": "2026-12-05T04:26:13+0000",
+      "fullContentUrl": "https://www.facebook.com/122120351655081011/posts/122130446325081011",
+      "source": "BFP RIX CRS Titay"
+    },
+    {
+      "id": "fb-bfp2-1002128899657876_122130444885081011",
+      "title": "PRESERVING NATURE, PROMOTING TOURISM: TITAY MFS CONDUCTS CLEANUP DRIVE AT TAGBI…",
+      "summary": "PRESERVING NATURE, PROMOTING TOURISM: TITAY MFS CONDUCTS CLEANUP DRIVE AT TAGBILAT FALLS\n\nAs part of its Social, Environmental, and Humanitarian Support Activities (SEHSA) initiative under the Oplan Ligtas Pamayanan (OLP) Program, Titay Municipal Fire Station personnel conducted a cleanup drive at Tagbilat Falls, one of Titay’s local tourist destinations. The activity aimed to preserve the natural beauty of the area, promote environmental responsibility, and help maintain a clean, safe, and welcoming environment for tourists and visitors.",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp2-1002128899657876_122130444885081011.jpg",
+      "publishedDate": "2026-12-05T04:16:56+0000",
+      "fullContentUrl": "https://www.facebook.com/122120351655081011/posts/122130444885081011",
+      "source": "BFP RIX CRS Titay"
+    },
+    {
+      "id": "fb-bfp2-1002128899657876_122130443331081011",
+      "title": "KEEPING MT. GAMPOY CLEAN AND GREEN: TITAY MFS CONDUCTS TOURISM CLEANUP DRIVE",
+      "summary": "KEEPING MT. GAMPOY CLEAN AND GREEN: TITAY MFS CONDUCTS TOURISM CLEANUP DRIVE\n\nAs part of its SEHSA initiative under the Oplan Ligtas Pamayanan (OLP) Program, Titay Municipal Fire Station personnel conducted a cleanup drive at Mt. Gampoy, one of Titay’s local tourist destinations. The activity aimed to help preserve the natural beauty of the area, promote environmental responsibility, and encourage a clean, safe, and welcoming environment for tourists and visitors.",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp2-1002128899657876_122130443331081011.jpg",
+      "publishedDate": "2026-12-05T04:11:03+0000",
+      "fullContentUrl": "https://www.facebook.com/122120351655081011/posts/122130443331081011",
+      "source": "BFP RIX CRS Titay"
+    },
+    {
+      "id": "fb-bfp2-1002128899657876_122130440937081011",
+      "title": "READY TO RESPOND: TITAY MFS CONDUCTS AMBULANCE VISIBILITY AT TAGBILAT FALLS",
+      "summary": "READY TO RESPOND: TITAY MFS CONDUCTS AMBULANCE VISIBILITY AT TAGBILAT FALLS\n\nTitay Municipal Fire Station, headed by SFO4 Neil P Siaron, conducted an ambulance visibility operation at Tagbilat Falls in Barangay Malagandis, Titay, Zamboanga Sibugay, on December 4, 2026. The activity aimed to ensure the availability of emergency medical assistance for visitors, promote public safety, and strengthen emergency response readiness at one of the municipality's tourist destinations.",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp2-1002128899657876_122130440937081011.jpg",
+      "publishedDate": "2026-12-05T03:53:07+0000",
+      "fullContentUrl": "https://www.facebook.com/122120351655081011/posts/122130440937081011",
+      "source": "BFP RIX CRS Titay"
+    },
+    {
+      "id": "fb-bfp2-1002128899657876_122130436371081011",
+      "title": "KEEPING MT. GAMPOY CLEAN AND GREEN: TITAY MFS CONDUCTS TOURISM CLEANUP DRIVE",
+      "summary": "KEEPING MT. GAMPOY CLEAN AND GREEN: TITAY MFS CONDUCTS TOURISM CLEANUP DRIVE\n\nAs part of its SEHSA initiative under the Oplan Ligtas Pamayanan (OLP) Program, Titay Municipal Fire Station personnel conducted a cleanup drive at Mt. Gampoy, one of Titay’s local tourist destinations. The activity aimed to help preserve the natural beauty of the area, promote environmental responsibility, and encourage a clean, safe, and welcoming environment for tourists and visitors.\n\nDasig Titay",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp2-1002128899657876_122130436371081011.jpg",
+      "publishedDate": "2026-12-05T02:50:06+0000",
+      "fullContentUrl": "https://www.facebook.com/reel/2595218537624949/",
+      "source": "BFP RIX CRS Titay"
+    },
+    {
+      "id": "fb-bfp2-1002128899657876_122130434913081011",
+      "title": "PROMOTING COMMUNITY LIVELIHOOD: TITAY MFS VISITS PHILSEED CACAO FERMENTATION AN…",
+      "summary": "PROMOTING COMMUNITY LIVELIHOOD: TITAY MFS VISITS PHILSEED CACAO FERMENTATION AND DRYING FACILITY\n\nAs part of the Talakayang Pangkabuhayan program, Titay Municipal Fire Station personnel visited the PhilSEED Community Cacao Fermentation and Drying Facility in Barangay Gomotoc, Titay, Zamboanga Sibugay, on December 4, 2026. The visit aimed to learn about the community's cacao livelihood initiative, assess the facility's site, and identify potential fire and safety hazards to help promote a safer working environment for the community.",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp2-1002128899657876_122130434913081011.jpg",
+      "publishedDate": "2026-12-05T02:37:57+0000",
+      "fullContentUrl": "https://www.facebook.com/122120351655081011/posts/122130434913081011",
+      "source": "BFP RIX CRS Titay"
+    },
+    {
+      "id": "fb-bfp2-1002128899657876_122130432645081011",
+      "title": "DISCOVERING LOCAL DESTINATIONS: TITAY MFS VISITS UMA CAFE AND PHILSEED CACAO FA…",
+      "summary": "DISCOVERING LOCAL DESTINATIONS: TITAY MFS VISITS UMA CAFE AND PHILSEED CACAO FACILITY\n\nAs part of the Oplan Ligtas Pamayanan (OLP) Program through the Bumbero Tourist Officer initiative, Titay Municipal Fire Station will visit UMA Cafe at Philseed Farm  and the PhilSEED Community Cacao Fermentation and Drying Facility in Barangay Gomotoc, Titay, Zamboanga Sibugay, on December 11, 2026. The activity aims to promote local tourism, familiarize firefighters with emerging community destinations, and strengthen their readiness to provide safety information and emergency assistance to visitors and tourists.",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp2-1002128899657876_122130432645081011.jpg",
+      "publishedDate": "2026-12-05T02:28:05+0000",
+      "fullContentUrl": "https://www.facebook.com/122120351655081011/posts/122130432645081011",
+      "source": "BFP RIX CRS Titay"
+    },
+    {
+      "id": "fb-bfp-111540694644827_1170534948823165",
+      "title": "𝐃𝐀𝐈𝐋𝐘 𝐅𝐎𝐑𝐌𝐀𝐓𝐈𝐎𝐍 𝐀𝐍𝐃 𝐑𝐀𝐍𝐊 𝐈𝐍𝐒𝐏𝐄𝐂𝐓𝐈𝐎𝐍",
+      "summary": "𝐃𝐀𝐈𝐋𝐘 𝐅𝐎𝐑𝐌𝐀𝐓𝐈𝐎𝐍 𝐀𝐍𝐃 𝐑𝐀𝐍𝐊 𝐈𝐍𝐒𝐏𝐄𝐂𝐓𝐈𝐎𝐍\n𝐈𝐍 𝐏𝐇𝐎𝐓𝐎𝐒 || \n   On December 05, 2026, personnel of the Titay Municipal Fire Station conducted their daily formation and rank inspection to ensure personnel readiness, proper grooming, and adherence to prescribed uniform standards and discipline.\nThe activity also served as an opportunity to disseminate important reminders, reinforce operational preparedness, and strengthen teamwork and professionalism in the performance of their duties.\nThe activity was conducted under the leadership of SFO4 Neil P Siaron, Acting Municipal Fire Marshal.\n#BFPRegionIX\n#titayfirestation\n#SerbisyongMayMalasakit\n#LigtasAngMayAlamLigtasAngMayAlam",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp-111540694644827_1170534948823165.jpg",
+      "publishedDate": "2026-12-05T00:51:06+0000",
+      "fullContentUrl": "https://www.facebook.com/1069816735561654/posts/1170534948823165",
+      "source": "BFP Titay"
+    },
+    {
+      "id": "fb-bfp-111540694644827_1061771066947206",
+      "title": "𝗗𝗔𝗜𝗟𝗬 𝗠𝗢𝗥𝗡𝗜𝗡𝗚 𝗔𝗖𝗧𝗜𝗩𝗜𝗧𝗬 was conducted by Titay Municipal Fir…",
+      "summary": "𝗗𝗔𝗜𝗟𝗬 𝗠𝗢𝗥𝗡𝗜𝗡𝗚 𝗔𝗖𝗧𝗜𝗩𝗜𝗧𝗬 was conducted by Titay Municipal Fire Station personnel today 05 December 2026(SATURDAY) headed by SFO4 Neil P Siaron, Acting Municipal Fire Marshal.\n\nThe activity includes: \n🔥 Physical Conditioning Exercise\n🔥 Cleaning of AOR/Fire Engine\n🔥 Skills Enhancement\nThis is purposely done to exhibit personnel's active preparation in case of emergency and fire calls.\n𝗗𝗜𝗦𝗖𝗟𝗔𝗜𝗠𝗘𝗥: Please note no copyright infringement is intended, and I do not own nor claim to own any of the original song used in this video.\n#SaPagiwasSaSunogDikaNagiisa \n#EverydayIsFirePreventionDay \n#FireSafetyTips\nOperasyon Nueve\nBfp Zamboanga Sibugay PO",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp-111540694644827_1061771066947206.jpg",
+      "publishedDate": "2026-12-04T21:21:13+0000",
+      "fullContentUrl": "https://www.facebook.com/1069816735561654/videos/1061771066947206",
+      "source": "BFP Titay"
+    },
     {
       "id": "fb-bfp-111540694644827_1169846668891993",
       "title": "Sana all may ka-talking stage. Pero kami, always ready to answer your emergency…",
@@ -462,6 +559,15 @@
       "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp2-1002128899657876_122130193971081011.jpg",
       "publishedDate": "2026-12-02T07:29:19+0000",
       "fullContentUrl": "https://www.facebook.com/122120351655081011/posts/122130193971081011",
+      "source": "BFP RIX CRS Titay"
+    },
+    {
+      "id": "fb-bfp2-1002128899657876_122130192765081011",
+      "title": "Titay Municipal Fire Station personnel conducted a fire safety lecture and demo…",
+      "summary": "Titay Municipal Fire Station personnel conducted a fire safety lecture and demonstration for employees of Yukuxi Convenience Store in Barangay Malagandis, Titay, Zamboanga Sibugay, on November 18, 2026, as part of the Talakayan at Damayang Pangkabuhayan program. The activity focused on proper fire extinguisher operation, including the PASS technique (Pull, Aim, Squeeze, and Sweep), and emphasized the importance of early fire detection, proper emergency response, and workplace fire prevention to equip employees with the knowledge and confidence to act during fire emergencies.",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp2-1002128899657876_122130192765081011.jpg",
+      "publishedDate": "2026-12-02T07:16:52+0000",
+      "fullContentUrl": "https://www.facebook.com/122120351655081011/posts/122130192765081011",
       "source": "BFP RIX CRS Titay"
     },
     {
@@ -726,15 +832,6 @@
       "source": "BFP RIX CRS Titay"
     },
     {
-      "id": "fb-pnp-101676331183641_1731850782284514",
-      "title": "FOOT PATROL:",
-      "summary": "FOOT PATROL: \n\nNovember 30, 2026 @ about 9:27 AM onwards\nPersonnel of Titay Municipal Police Station conducted intensified Foot Patrol and distribution of flyers at  Barangay Palomoc, Titay, Zamboanga Sibugay \n\n#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman \n\n“In case of emergency call 911” \n\n#dofootpatrolnovember2026 \n#pro9footpatrolnovember302026\n#zsbppofootpatrolnovember302026\n#titaympsfootpatrolnovember302026",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-pnp-101676331183641_1731850782284514.jpg",
-      "publishedDate": "2026-11-30T06:13:52+0000",
-      "fullContentUrl": "https://www.facebook.com/reel/1684523496521113/",
-      "source": "PNP Titay"
-    },
-    {
       "id": "fb-bfp-111540694644827_1165106742699319",
       "title": "𝐃𝐀𝐈𝐋𝐘 𝐅𝐎𝐑𝐌𝐀𝐓𝐈𝐎𝐍 𝐀𝐍𝐃 𝐑𝐀𝐍𝐊 𝐈𝐍𝐒𝐏𝐄𝐂𝐓𝐈𝐎𝐍",
       "summary": "𝐃𝐀𝐈𝐋𝐘 𝐅𝐎𝐑𝐌𝐀𝐓𝐈𝐎𝐍 𝐀𝐍𝐃 𝐑𝐀𝐍𝐊 𝐈𝐍𝐒𝐏𝐄𝐂𝐓𝐈𝐎𝐍\n𝐈𝐍 𝐏𝐇𝐎𝐓𝐎𝐒 || \n   On November 30, 2026, personnel of the Titay Municipal Fire Station conducted their daily formation and rank inspection to ensure personnel readiness, proper grooming, and adherence to prescribed uniform standards and discipline.\nThe activity also served as an opportunity to disseminate important reminders, reinforce operational preparedness, and strengthen teamwork and professionalism in the performance of their duties.\nThe activity was conducted under the leadership of SFO4 Neil P Siaron, Acting Municipal Fire Marshal.\n#BFPRegionIX\n#titayfirestation\n#SerbisyongMayMalasakit\n#LigtasAngMayAlamLigtasAngMayAlam S",
@@ -807,30 +904,12 @@
       "source": "BFP Titay"
     },
     {
-      "id": "fb-bfp-111540694644827_1162397609636899",
-      "title": "PHYSICAL AND MENTAL WELLNESS ACTIVITY",
-      "summary": "PHYSICAL AND MENTAL WELLNESS ACTIVITY\n\nIN PHOTOS || In support of the 18-Day Campaign to End Violence Against Women (VAW), personnel of the Titay Municipal Fire Station engaged in a pickleball activity to promote physical fitness, mental well-being, stress reduction, and camaraderie among personnel. The activity also emphasized the importance of maintaining a healthy lifestyle and fostering a supportive environment that advocates respect, equality, and a community free from violence and abuse.\n\nThis activity was conducted under the leadership of SFO4 Neil P Siaron, Acting Municipal Fire Marshal.\n\nFor emergencies, call 911 or the Titay MFS hotline at 0965-509-0944.\n\n#BFPRegion9\n#BFPTitay\n#18DayCampaignToEndVAW\n#VAWFreePH\n#SafeSpacesAct",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp-111540694644827_1162397609636899.jpg",
-      "publishedDate": "2026-11-27T11:16:00+0000",
-      "fullContentUrl": "https://www.facebook.com/1069816735561654/posts/1162397609636899",
-      "source": "BFP Titay"
-    },
-    {
       "id": "fb-bfp-111540694644827_1162059779670682",
       "title": "NATIONWIDE ADVENT RECOLLECTION VIA FACEBOOK LIVE",
       "summary": "NATIONWIDE ADVENT RECOLLECTION VIA FACEBOOK LIVE\n\nIN PHOTOS || Personnel of the Bureau of Fire Protection – Titay Municipal Fire Station participated in the Nationwide Advent Recollection through a Facebook Live broadcast, carrying the theme “Peace and All Good.” The recollection was facilitated by the guest resource speaker, Rev. Fr. Gerico “Jerry” M. Orbos, SVD, of the Christ the King Mission Seminary.\n\nThe activity provided an opportunity for personnel to deepen their faith, reflect on the true meaning of Advent, and strengthen their spiritual commitment to serving God and the community with compassion, peace, and goodwill.\n\nThe activity was conducted under the leadership of SFO4 Neil P. Siaron, Acting Municipal Fire Marshal.\n\n#BFPRegionIX\n#TitayFireStation\n#NationwideAdventRecollection\n#PeaceAndAllGood",
       "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp-111540694644827_1162059779670682.jpg",
       "publishedDate": "2026-11-27T03:25:06+0000",
       "fullContentUrl": "https://www.facebook.com/1069816735561654/posts/1162059779670682",
-      "source": "BFP Titay"
-    },
-    {
-      "id": "fb-bfp-111540694644827_1162038943006099",
-      "title": "DAILY FORMATION AND RANK INSPECTION",
-      "summary": "DAILY FORMATION AND RANK INSPECTION\n\nIN PHOTOS || On November 27, 2026, personnel of the Titay Municipal Fire Station conducted their daily formation and rank inspection to ensure personnel readiness, proper grooming, and adherence to prescribed uniform standards and discipline.\n\nThe activity also served as an opportunity to disseminate important reminders, reinforce operational preparedness, and strengthen teamwork and professionalism in the performance of their duties.\n\nThe activity was conducted under the leadership of SFO4 Neil P Siaron, Acting Municipal Fire Marshal.\n\n#BFPRegionIX\n#TitayFireStation\n#SerbisyongMayMalasakit\n#LigtasAngMayAlam",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp-111540694644827_1162038943006099.jpg",
-      "publishedDate": "2026-11-27T02:56:24+0000",
-      "fullContentUrl": "https://www.facebook.com/1069816735561654/posts/1162038943006099",
       "source": "BFP Titay"
     },
     {
@@ -852,15 +931,6 @@
       "source": "BFP RIX CRS Titay"
     },
     {
-      "id": "fb-bfp-111540694644827_1458753462369936",
-      "title": "𝗗𝗔𝗜𝗟𝗬 𝗠𝗢𝗥𝗡𝗜𝗡𝗚 𝗔𝗖𝗧𝗜𝗩𝗜𝗧𝗬 was conducted by Titay Municipal Fir…",
-      "summary": "𝗗𝗔𝗜𝗟𝗬 𝗠𝗢𝗥𝗡𝗜𝗡𝗚 𝗔𝗖𝗧𝗜𝗩𝗜𝗧𝗬 was conducted by Titay Municipal Fire Station personnel today 27 November 2026 (FRIDAY) headed by SFO4 Neil P Siaron, Acting Municipal Fire Marshal.\n\nThe activity includes: \n🔥 Physical Conditioning Exercise\n🔥 Cleaning of AOR/Fire Engine\n🔥 Skills Enhancement\nThis is purposely done to exhibit personnel's active preparation in case of emergency and fire calls.\n𝗗𝗜𝗦𝗖𝗟𝗔𝗜𝗠𝗘𝗥: Please note no copyright infringement is intended, and I do not own nor claim to own any of the original song used in this video.\n#SaPagiwasSaSunogDikaNagiisa \n#EverydayIsFirePreventionDay \n#FireSafetyTips\nOperasyon Nueve\nBfp Zamboanga Sibugay PO",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp-111540694644827_1458753462369936.jpg",
-      "publishedDate": "2026-11-26T21:36:27+0000",
-      "fullContentUrl": "https://www.facebook.com/1069816735561654/videos/1458753462369936",
-      "source": "BFP Titay"
-    },
-    {
       "id": "fb-bfp2-1002128899657876_122129640951081011",
       "title": "HOUSE-TO-HOUSE SURVEY",
       "summary": "HOUSE-TO-HOUSE SURVEY\n\nIN PHOTOS || On November 26, 2026, personnel of the Titay Municipal Fire Station conducted a house-to-house survey in Barangay Poblacion, Titay, Zamboanga Sibugay, to assess fire safety conditions in residential areas, identify potential fire hazards, and promote awareness of fire prevention and safety measures among residents.\n\nThe activity aims to strengthen community awareness and encourage public participation in preventing fire incidents.\n\nThe activity was conducted under the leadership of SFO4 Neil P Siaron, Acting Municipal Fire Marshal.\n\nFor emergencies, call 911 or the Titay MFS hotline at 0965-509-0944.",
@@ -870,15 +940,6 @@
       "source": "BFP RIX CRS Titay"
     },
     {
-      "id": "fb-bfp-111540694644827_1161022339774426",
-      "title": "HOUSE-TO-HOUSE SURVEY",
-      "summary": "HOUSE-TO-HOUSE SURVEY\n\nIN PHOTOS || On November 26, 2026, personnel of the Titay Municipal Fire Station conducted a house-to-house survey in Barangay Poblacion, Titay, Zamboanga Sibugay, to assess fire safety conditions in residential areas, identify potential fire hazards, and promote awareness of fire prevention and safety measures among residents.\n\nThe activity aims to strengthen community awareness and encourage public participation in preventing fire incidents.\n\nThe activity was conducted under the leadership of SFO4 Neil P Siaron, Acting Municipal Fire Marshal.\n\nFor emergencies, call 911 or the Titay MFS hotline at 0965-509-0944.",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp-111540694644827_1161022339774426.jpg",
-      "publishedDate": "2026-11-26T04:10:27+0000",
-      "fullContentUrl": "https://www.facebook.com/1069816735561654/posts/1161022339774426",
-      "source": "BFP Titay"
-    },
-    {
       "id": "fb-bfp2-1002128899657876_122129638491081011",
       "title": "DISTRIBUTION OF FIRE SAFETY LEAFLETS",
       "summary": "DISTRIBUTION OF FIRE SAFETY LEAFLETS\n\nIN PHOTOS || On November 26, 2026, personnel of the Titay Municipal Fire Station conducted the distribution of fire safety leaflets to residents of the community to promote fire prevention awareness and educate the public on basic fire safety practices and precautionary measures.\n\nThe activity aims to encourage community participation in preventing fire incidents and maintaining a safe environment.\n\nThe activity was conducted under the leadership of SFO4 Neil P Siaron, Acting Municipal Fire Marshal.\n\nFor emergencies, call 911 or the Titay MFS hotline at 0965-509-0944.",
@@ -886,15 +947,6 @@
       "publishedDate": "2026-11-26T03:50:00+0000",
       "fullContentUrl": "https://www.facebook.com/122120351655081011/posts/122129638491081011",
       "source": "BFP RIX CRS Titay"
-    },
-    {
-      "id": "fb-bfp-111540694644827_1160897709786889",
-      "title": "DAILY FORMATION AND RANK INSPECTION",
-      "summary": "DAILY FORMATION AND RANK INSPECTION\n\nIN PHOTOS || On November 6, 2026, personnel of the Titay Municipal Fire Station conducted their daily formation and rank inspection to ensure personnel readiness, proper grooming, and strict adherence to prescribed uniform standards and discipline.\n\nThe activity also served as an opportunity to disseminate important reminders, reinforce station protocols, and strengthen teamwork and operational preparedness among personnel.\n\nThe activity was conducted under the leadership of SFO4 Neil P Siaron, Acting Municipal Fire Marshal.\n\nFor emergencies, call 911 or the Titay MFS hotline at 0965-509-0944.",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp-111540694644827_1160897709786889.jpg",
-      "publishedDate": "2026-11-26T01:14:14+0000",
-      "fullContentUrl": "https://www.facebook.com/1069816735561654/posts/1160897709786889",
-      "source": "BFP Titay"
     },
     {
       "id": "fb-bfp2-1002128899657876_122129561721081011",
@@ -921,78 +973,6 @@
       "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp2-1002128899657876_122129559945081011.jpg",
       "publishedDate": "2026-11-25T06:52:18+0000",
       "fullContentUrl": "https://www.facebook.com/122120351655081011/posts/122129559945081011",
-      "source": "BFP RIX CRS Titay"
-    },
-    {
-      "id": "fb-bfp2-1002128899657876_122129558571081011",
-      "title": "𝐓𝐀𝐋𝐀𝐊𝐀𝐘𝐀𝐍 𝐀𝐓 𝐃𝐀𝐌𝐀𝐘𝐀𝐍𝐆 𝐏𝐀𝐍𝐆𝐊𝐀𝐁𝐔𝐇𝐀𝐘𝐀𝐍",
-      "summary": "𝐓𝐀𝐋𝐀𝐊𝐀𝐘𝐀𝐍 𝐀𝐓 𝐃𝐀𝐌𝐀𝐘𝐀𝐍𝐆 𝐏𝐀𝐍𝐆𝐊𝐀𝐁𝐔𝐇𝐀𝐘𝐀𝐍\nIN PHOTOS | On November 25, 2026, personnel of the Titay Municipal Fire Station participated in the Talakayan at Damayang Pangkabuhayan held at Alindayo-Canoy Meat Shop, Poblacion, Titay, Zamboanga Sibugay.\nThe activity served as an opportunity to strengthen community engagement, promote public awareness, and discuss matters concerning fire safety, disaster preparedness, and the importance of community cooperation in ensuring public safety.\nThrough initiatives like this, the Bureau of Fire Protection continues to uphold its commitment to building safer, more informed, and disaster-resilient communities.\nFor emergencies, call 911 or the Titay MFS hotline at 0965-509-0944.",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp2-1002128899657876_122129558571081011.jpg",
-      "publishedDate": "2026-11-25T06:49:24+0000",
-      "fullContentUrl": "https://www.facebook.com/122120351655081011/posts/122129558571081011",
-      "source": "BFP RIX CRS Titay"
-    },
-    {
-      "id": "fb-bfp2-1002128899657876_122129557239081011",
-      "title": "𝐓𝐀𝐋𝐀𝐊𝐀𝐘𝐀𝐍 𝐀𝐓 𝐃𝐀𝐌𝐀𝐘𝐀𝐍𝐆 𝐏𝐀𝐍𝐆𝐊𝐀𝐁𝐔𝐇𝐀𝐘𝐀𝐍",
-      "summary": "𝐓𝐀𝐋𝐀𝐊𝐀𝐘𝐀𝐍 𝐀𝐓 𝐃𝐀𝐌𝐀𝐘𝐀𝐍𝐆 𝐏𝐀𝐍𝐆𝐊𝐀𝐁𝐔𝐇𝐀𝐘𝐀𝐍\nIN PHOTOS | On November 25, 2026, personnel of the Titay Municipal Fire Station participated in the Talakayan at Damayang Pangkabuhayan held at Shirley Benignos Meat Shop, Poblacion, Titay, Zamboanga Sibugay.\nThe activity served as an opportunity to strengthen community engagement, promote public awareness, and discuss matters concerning fire safety, disaster preparedness, and the importance of community cooperation in ensuring public safety.\nThrough initiatives like this, the Bureau of Fire Protection continues to uphold its commitment to building safer, more informed, and disaster-resilient communities.\nFor emergencies, call 911 or the Titay MFS hotline at 0965-509-0944.",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp2-1002128899657876_122129557239081011.jpg",
-      "publishedDate": "2026-11-25T06:46:46+0000",
-      "fullContentUrl": "https://www.facebook.com/122120351655081011/posts/122129557239081011",
-      "source": "BFP RIX CRS Titay"
-    },
-    {
-      "id": "fb-bfp2-1002128899657876_122129556207081011",
-      "title": "𝐓𝐀𝐋𝐀𝐊𝐀𝐘𝐀𝐍 𝐀𝐓 𝐃𝐀𝐌𝐀𝐘𝐀𝐍𝐆 𝐏𝐀𝐍𝐆𝐊𝐀𝐁𝐔𝐇𝐀𝐘𝐀𝐍",
-      "summary": "𝐓𝐀𝐋𝐀𝐊𝐀𝐘𝐀𝐍 𝐀𝐓 𝐃𝐀𝐌𝐀𝐘𝐀𝐍𝐆 𝐏𝐀𝐍𝐆𝐊𝐀𝐁𝐔𝐇𝐀𝐘𝐀𝐍\nIN PHOTOS | On November 25, 2026, personnel of the Titay Municipal Fire Station participated in the Talakayan at Damayang Pangkabuhayan held at Cheerlyn Baga Carinderia, Poblacion, Titay, Zamboanga Sibugay.\nThe activity served as an opportunity to strengthen community engagement, promote public awareness, and discuss matters concerning fire safety, disaster preparedness, and the importance of community cooperation in ensuring public safety.\nThrough initiatives like this, the Bureau of Fire Protection continues to uphold its commitment to building safer, more informed, and disaster-resilient communities.\nFor emergencies, call 911 or the Titay MFS hotline at 0965-509-0944.",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp2-1002128899657876_122129556207081011.jpg",
-      "publishedDate": "2026-11-25T06:41:41+0000",
-      "fullContentUrl": "https://www.facebook.com/122120351655081011/posts/122129556207081011",
-      "source": "BFP RIX CRS Titay"
-    },
-    {
-      "id": "fb-bfp2-1002128899657876_122129555157081011",
-      "title": "𝐓𝐀𝐋𝐀𝐊𝐀𝐘𝐀𝐍 𝐀𝐓 𝐃𝐀𝐌𝐀𝐘𝐀𝐍𝐆 𝐏𝐀𝐍𝐆𝐊𝐀𝐁𝐔𝐇𝐀𝐘𝐀𝐍",
-      "summary": "𝐓𝐀𝐋𝐀𝐊𝐀𝐘𝐀𝐍 𝐀𝐓 𝐃𝐀𝐌𝐀𝐘𝐀𝐍𝐆 𝐏𝐀𝐍𝐆𝐊𝐀𝐁𝐔𝐇𝐀𝐘𝐀𝐍\nIN PHOTOS | On November 25, 2026, personnel of the Titay Municipal Fire Station participated in the Talakayan at Damayang Pangkabuhayan held at Helen Mejoy Sari-Sari Store, Poblacion, Titay, Zamboanga Sibugay.\nThe activity served as an opportunity to strengthen community engagement, promote public awareness, and discuss matters concerning fire safety, disaster preparedness, and the importance of community cooperation in ensuring public safety.\nThrough initiatives like this, the Bureau of Fire Protection continues to uphold its commitment to building safer, more informed, and disaster-resilient communities.\nFor emergencies, call 911 or the Titay MFS hotline at 0965-509-0944.",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp2-1002128899657876_122129555157081011.jpg",
-      "publishedDate": "2026-11-25T06:38:38+0000",
-      "fullContentUrl": "https://www.facebook.com/122120351655081011/posts/122129555157081011",
-      "source": "BFP RIX CRS Titay"
-    },
-    {
-      "id": "fb-bfp2-1002128899657876_122129554281081011",
-      "title": "𝐓𝐀𝐋𝐀𝐊𝐀𝐘𝐀𝐍 𝐀𝐓 𝐃𝐀𝐌𝐀𝐘𝐀𝐍𝐆 𝐏𝐀𝐍𝐆𝐊𝐀𝐁𝐔𝐇𝐀𝐘𝐀𝐍",
-      "summary": "𝐓𝐀𝐋𝐀𝐊𝐀𝐘𝐀𝐍 𝐀𝐓 𝐃𝐀𝐌𝐀𝐘𝐀𝐍𝐆 𝐏𝐀𝐍𝐆𝐊𝐀𝐁𝐔𝐇𝐀𝐘𝐀𝐍\nIN PHOTOS | On November 25, 2026, personnel of the Titay Municipal Fire Station participated in the Talakayan at Damayang Pangkabuhayan held at Sarah Family Sari-Sari Store, Poblacion, Titay, Zamboanga Sibugay.\nThe activity served as an opportunity to strengthen community engagement, promote public awareness, and discuss matters concerning fire safety, disaster preparedness, and the importance of community cooperation in ensuring public safety.\nThrough initiatives like this, the Bureau of Fire Protection continues to uphold its commitment to building safer, more informed, and disaster-resilient communities.\nFor emergencies, call 911 or the Titay MFS hotline at 0965-509-0944.",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp2-1002128899657876_122129554281081011.jpg",
-      "publishedDate": "2026-11-25T06:35:51+0000",
-      "fullContentUrl": "https://www.facebook.com/122120351655081011/posts/122129554281081011",
-      "source": "BFP RIX CRS Titay"
-    },
-    {
-      "id": "fb-bfp2-1002128899657876_122129553519081011",
-      "title": "𝐓𝐀𝐋𝐀𝐊𝐀𝐘𝐀𝐍 𝐀𝐓 𝐃𝐀𝐌𝐀𝐘𝐀𝐍𝐆 𝐏𝐀𝐍𝐆𝐊𝐀𝐁𝐔𝐇𝐀𝐘𝐀𝐍",
-      "summary": "𝐓𝐀𝐋𝐀𝐊𝐀𝐘𝐀𝐍 𝐀𝐓 𝐃𝐀𝐌𝐀𝐘𝐀𝐍𝐆 𝐏𝐀𝐍𝐆𝐊𝐀𝐁𝐔𝐇𝐀𝐘𝐀𝐍\nIN PHOTOS | On November 25, 2026, personnel of the Titay Municipal Fire Station participated in the Talakayan at Damayang Pangkabuhayan held at Lezyle Store, Poblacion, Titay, Zamboanga Sibugay.\nThe activity served as an opportunity to strengthen community engagement, promote public awareness, and discuss matters concerning fire safety, disaster preparedness, and the importance of community cooperation in ensuring public safety.\nThrough initiatives like this, the Bureau of Fire Protection continues to uphold its commitment to building safer, more informed, and disaster-resilient communities.\nFor emergencies, call 911 or the Titay MFS hotline at 0965-509-0944.",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp2-1002128899657876_122129553519081011.jpg",
-      "publishedDate": "2026-11-25T06:31:47+0000",
-      "fullContentUrl": "https://www.facebook.com/122120351655081011/posts/122129553519081011",
-      "source": "BFP RIX CRS Titay"
-    },
-    {
-      "id": "fb-bfp2-1002128899657876_122129552781081011",
-      "title": "𝐓𝐀𝐋𝐀𝐊𝐀𝐘𝐀𝐍 𝐀𝐓 𝐃𝐀𝐌𝐀𝐘𝐀𝐍𝐆 𝐏𝐀𝐍𝐆𝐊𝐀𝐁𝐔𝐇𝐀𝐘𝐀𝐍",
-      "summary": "𝐓𝐀𝐋𝐀𝐊𝐀𝐘𝐀𝐍 𝐀𝐓 𝐃𝐀𝐌𝐀𝐘𝐀𝐍𝐆 𝐏𝐀𝐍𝐆𝐊𝐀𝐁𝐔𝐇𝐀𝐘𝐀𝐍\nIN PHOTOS | On November 25, 2026, personnel of the Titay Municipal Fire Station participated in the Talakayan at Damayang Pangkabuhayan held at Fe Pedurano Gulayan, Poblacion, Titay, Zamboanga Sibugay.\nThe activity served as an opportunity to strengthen community engagement, promote public awareness, and discuss matters concerning fire safety, disaster preparedness, and the importance of community cooperation in ensuring public safety.\nThrough initiatives like this, the Bureau of Fire Protection continues to uphold its commitment to building safer, more informed, and disaster-resilient communities.\nFor emergencies, call 911 or the Titay MFS hotline at 0965-509-0944.",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp2-1002128899657876_122129552781081011.jpg",
-      "publishedDate": "2026-11-25T06:28:27+0000",
-      "fullContentUrl": "https://www.facebook.com/122120351655081011/posts/122129552781081011",
-      "source": "BFP RIX CRS Titay"
-    },
-    {
-      "id": "fb-bfp2-1002128899657876_122129552073081011",
-      "title": "𝐓𝐀𝐋𝐀𝐊𝐀𝐘𝐀𝐍 𝐀𝐓 𝐃𝐀𝐌𝐀𝐘𝐀𝐍𝐆 𝐏𝐀𝐍𝐆𝐊𝐀𝐁𝐔𝐇𝐀𝐘𝐀𝐍",
-      "summary": "𝐓𝐀𝐋𝐀𝐊𝐀𝐘𝐀𝐍 𝐀𝐓 𝐃𝐀𝐌𝐀𝐘𝐀𝐍𝐆 𝐏𝐀𝐍𝐆𝐊𝐀𝐁𝐔𝐇𝐀𝐘𝐀𝐍\nIN PHOTOS | On November 25, 2026, personnel of the Titay Municipal Fire Station participated in the Talakayan at Damayang Pangkabuhayan held at Orboda Store, Poblacion, Titay, Zamboanga Sibugay.\nThe activity served as an opportunity to strengthen community engagement, promote public awareness, and discuss matters concerning fire safety, disaster preparedness, and the importance of community cooperation in ensuring public safety.\nThrough initiatives like this, the Bureau of Fire Protection continues to uphold its commitment to building safer, more informed, and disaster-resilient communities.\nFor emergencies, call 911 or the Titay MFS hotline at 0965-509-0944.",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp2-1002128899657876_122129552073081011.jpg",
-      "publishedDate": "2026-11-25T06:24:25+0000",
-      "fullContentUrl": "https://www.facebook.com/122120351655081011/posts/122129552073081011",
       "source": "BFP RIX CRS Titay"
     },
     {
