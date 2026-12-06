@@ -1,5 +1,5 @@
 {
-  "version": "1.0.191",
+  "version": "1.0.192",
   "hotlines": [
     {
       "Hotline": "BFP",
@@ -200,13 +200,6 @@
       "description": "Have you been to Tagbilat Falls? Share your best photo and let us see your favorite moments featuring the beauty of Tagbilat Falls!\n\nDrop your photos in the comment section. Let's see your Tagbilat Falls experience! ❤️\n\n#DASIGTITAY",
       "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-751559508033473_122199440954935139.jpg",
       "targetUrl": "https://www.facebook.com/122185088246935139/posts/122199440954935139"
-    },
-    {
-      "id": "fb-751559508033473_122199343124935139",
-      "title": "Dasig Titay from Mima Otlum!",
-      "description": "Dasig Titay from Mima Otlum!\n\n#DASIGTITAY",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-751559508033473_122199343124935139.jpg",
-      "targetUrl": "https://www.facebook.com/reel/896918536782025/"
     }
   ],
   "newsArticles": [
