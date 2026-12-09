@@ -1,5 +1,5 @@
 {
-  "version": 668,
+  "version": 670,
   "alerts": [
     {
       "id": "eq-2026-12-07T23558.85122.17",
@@ -4747,6 +4747,6 @@
       "PAGASA unavailable: Timeout for https://publicalert.pagasa.dost.gov.ph/feeds/"
     ],
     "pagasa": "failed: Timeout for https://publicalert.pagasa.dost.gov.ph/feeds/",
-    "checked_at": "2026-12-09T04:17:33.007Z"
+    "checked_at": "2026-12-09T04:29:35.771Z"
   }
 }
