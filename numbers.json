@@ -1,5 +1,5 @@
 {
-  "version": "1.0.199",
+  "version": "1.0.200",
   "hotlines": [
     {
       "Hotline": "BFP",
@@ -33,6 +33,20 @@
     }
   ],
   "advertisements": [
+    {
+      "id": "fb-751559508033473_122204314892935139",
+      "title": "Thank you, Christian!🥺🫂❤️",
+      "description": "Thank you, Christian!🥺🫂❤️\n\n#DASIGTITAY",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-751559508033473_122204314892935139.jpg",
+      "targetUrl": "https://www.facebook.com/reel/1721266853010326/"
+    },
+    {
+      "id": "fb-751559508033473_122204302358935139",
+      "title": "Aray ko💔",
+      "description": "Aray ko💔\n\nAli na! Laag ta sa Titay Park para sa Himig Pasko 2.0!🎤\n\nDasig Titay with Mayora DONRIO Martinez.☝️\n\n#DASIGTITAY",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-751559508033473_122204302358935139.jpg",
+      "targetUrl": "https://www.facebook.com/reel/1206594445271905/"
+    },
     {
       "id": "fb-751559508033473_122204177948935139",
       "title": "WALANG IMPOSIBLE!☝️",
@@ -172,30 +186,144 @@
       "description": "Taytay Night Market.⭐️✨\n\n#DASIGTITAY",
       "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-751559508033473_122201606816935139.jpg",
       "targetUrl": "https://www.facebook.com/reel/1432273509081554/"
-    },
-    {
-      "id": "fb-751559508033473_122201121560935139",
-      "title": "Preparation in full bloom. See you this December 2, 2026 at Titay Municipal Par…",
-      "description": "Preparation in full bloom. See you this December 2, 2026 at Titay Municipal Park, 6:00 PM.\n\nDasig Titay with Mayora DONRIO Martinez-Castillo.❤️\n\n#DASIGTITAY",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-751559508033473_122201121560935139.jpg",
-      "targetUrl": "https://www.facebook.com/reel/1858725008778382/"
-    },
-    {
-      "id": "fb-751559508033473_122201011238935139",
-      "title": "PASKO SA TITAY 2026 🎄",
-      "description": "PASKO SA TITAY 2026 🎄\n\nSAVE THE DATES!\n\nThe most wonderful time of the year is coming to Titay! Let us celebrate the joy, warmth, and magic of Christmas with our fellow Titayanons.\n\nDaghang salamat, Mayora DONRIO Martinez-Castillo, sa padayon nga suporta ug paghimo nga mas malipayon ug makahuluganon ang Pasko para sa tanang Titayanon.\n\nSee you, Titayanons! DASIG TITAY!❤️\n\n#DASIGTITAY",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-751559508033473_122201011238935139.jpg",
-      "targetUrl": "https://www.facebook.com/122185088246935139/posts/122201011238935139"
-    },
-    {
-      "id": "fb-751559508033473_122200967630935139",
-      "title": "The Municipality of Titay successfully celebrates the culmination of this year’…",
-      "description": "The Municipality of Titay successfully celebrates the culmination of this year’s Children’s Month!\n\nOur heartfelt thanks to Mayor DONRIO Martinez-Castillo for her continued support and commitment to programs that uphold the welfare and development of every child.\n\nThank you as well to Ma’am Sonia Ofancia and the MSWDO team for leading this meaningful celebration.\n\nCongratulations to our ECCD teachers and staff for your dedication, hard work, and genuine care for our young Titayanons. Your efforts make every child feel valued, included, and loved.\n\nA brighter future begins with children who are given the opportunity to learn, grow, and thrive. ❤️\n\n#DASIGTITAY",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-751559508033473_122200967630935139.jpg",
-      "targetUrl": "https://www.facebook.com/122185088246935139/posts/122200967630935139"
     }
   ],
   "newsArticles": [
+    {
+      "id": "fb-pnp-101676331183641_1748012404001685",
+      "title": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman",
+      "summary": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman\n#ToServeandProtect",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-pnp-101676331183641_1748012404001685.jpg",
+      "publishedDate": "2026-12-13T02:10:55+0000",
+      "fullContentUrl": "https://www.facebook.com/1621772776625649/posts/1748012404001685",
+      "source": "PNP Titay"
+    },
+    {
+      "id": "fb-pnp-101676331183641_1748012070668385",
+      "title": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman",
+      "summary": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman\n#ToServeandProtect",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-pnp-101676331183641_1748012070668385.jpg",
+      "publishedDate": "2026-12-13T02:10:31+0000",
+      "fullContentUrl": "https://www.facebook.com/1621772776625649/posts/1748012070668385",
+      "source": "PNP Titay"
+    },
+    {
+      "id": "fb-pnp-101676331183641_1748011607335098",
+      "title": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman",
+      "summary": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman\n#ToServeandProtect",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-pnp-101676331183641_1748011607335098.jpg",
+      "publishedDate": "2026-12-13T02:10:02+0000",
+      "fullContentUrl": "https://www.facebook.com/1621772776625649/posts/1748011607335098",
+      "source": "PNP Titay"
+    },
+    {
+      "id": "fb-pnp-101676331183641_1748011277335131",
+      "title": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman",
+      "summary": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman\n#ToServeandProtect",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-pnp-101676331183641_1748011277335131.jpg",
+      "publishedDate": "2026-12-13T02:09:34+0000",
+      "fullContentUrl": "https://www.facebook.com/1621772776625649/posts/1748011277335131",
+      "source": "PNP Titay"
+    },
+    {
+      "id": "fb-pnp-101676331183641_1748010607335198",
+      "title": "MOTORCYCLE PATROL:",
+      "summary": "MOTORCYCLE PATROL:\nDecember 13, 2026 @ about 8:15 AM onwards\nPersonnel of Titay Municipal Police Station,  conducted intensified Motorcycle Patrol at Barangay Poblacion, Titay, Zamboanga Sibugay\n#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman\n“In case of emergency call 911”\n#domotorcyclepatroldecember132026\n#pro9motorcyclepatroldecember132026\n#zsbppomotorcyclepatroldecember132026\n#titaympsmotorcyclepatroldecember132026",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-pnp-101676331183641_1748010607335198.jpg",
+      "publishedDate": "2026-12-13T02:09:17+0000",
+      "fullContentUrl": "https://www.facebook.com/reel/2392552201560499/",
+      "source": "PNP Titay"
+    },
+    {
+      "id": "fb-bfp-111540694644827_1179635711246422",
+      "title": "𝐃𝐀𝐈𝐋𝐘 𝐅𝐎𝐑𝐌𝐀𝐓𝐈𝐎𝐍 𝐀𝐍𝐃 𝐑𝐀𝐍𝐊 𝐈𝐍𝐒𝐏𝐄𝐂𝐓𝐈𝐎𝐍",
+      "summary": "𝐃𝐀𝐈𝐋𝐘 𝐅𝐎𝐑𝐌𝐀𝐓𝐈𝐎𝐍 𝐀𝐍𝐃 𝐑𝐀𝐍𝐊 𝐈𝐍𝐒𝐏𝐄𝐂𝐓𝐈𝐎𝐍\nDecember 13, 2026\nIN PHOTOS | Personnel of the Titay Municipal Fire Station conducted its Daily Formation and Rank Inspection to ensure personnel readiness, proper grooming, discipline, and compliance with prescribed uniform standards.\nThe activity also served as an opportunity to disseminate important reminders, reinforce operational preparedness, and strengthen the commitment of every personnel to perform their duties and responsibilities with professionalism, dedication, and discipline.\nThe activity was conducted under the leadership of SFO4 Neil P Siaron, Acting Municipal Fire Marshal, emphasizing the importance of discipline, accountability, and readiness in delivering effective fire protection and emergency response services to the community.\nFor emergencies, call 911 or the Titay MFS hotline at 0965-509-0944.\n#TitayMFS\n#DailyFormation\n#RankInspection\n#DisiplinaAtH kahandaan\n#BFPRegionIX\n#BFPBayanNgTitay",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp-111540694644827_1179635711246422.jpg",
+      "publishedDate": "2026-12-13T01:34:13+0000",
+      "fullContentUrl": "https://www.facebook.com/1069816735561654/posts/1179635711246422",
+      "source": "BFP Titay"
+    },
+    {
+      "id": "fb-pnp-101676331183641_1747094050760187",
+      "title": "FOOT PATROL:",
+      "summary": "FOOT PATROL: \n\nDecember 12, 2026 @ about 4:02 PM onwards\nPersonnel of Titay Municipal Police Station conducted intensified Foot Patrol and distribution of flyers at  Barangay Poblacion, Titay, Zamboanga Sibugay \n\n#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman \n\n“In case of emergency call 911” \n\n#dofootpatroldecember2026 \n#pro9footpatroldecember122026\n#zsbppofootpatroldecember122026\n#titaympsfootpatroldecember122026",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-pnp-101676331183641_1747094050760187.jpg",
+      "publishedDate": "2026-12-12T08:20:22+0000",
+      "fullContentUrl": "https://www.facebook.com/reel/1929634241331733/",
+      "source": "PNP Titay"
+    },
+    {
+      "id": "fb-pnp-101676331183641_1747091620760430",
+      "title": "MOBILE PATROL:",
+      "summary": "MOBILE PATROL: \n\nDecember 12, 2026 @ about 11:25 AM onwards\nPersonnel of Titay Municipal Police Station conducted intensified Mobile Patrol at Barangay Palomoc, Titay, Zamboanga Sibugay.\n\n#bagongpnpparasabagongpilipinasserbisyongmabilistapatatnararamdaman \n\n“In case of emergency call 911”\n\n#domobilepatroldecember122026\n#pro9mobilepatroldecember122026\n#zsbppomobilepatroldecember122026\n#titaympsmobilepatroldecember122026",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-pnp-101676331183641_1747091620760430.jpg",
+      "publishedDate": "2026-12-12T08:18:33+0000",
+      "fullContentUrl": "https://www.facebook.com/reel/1039305741836025/",
+      "source": "PNP Titay"
+    },
+    {
+      "id": "fb-pnp-101676331183641_1747085264094399",
+      "title": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman",
+      "summary": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman\n#ToServeandProtect",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-pnp-101676331183641_1747085264094399.jpg",
+      "publishedDate": "2026-12-12T08:12:23+0000",
+      "fullContentUrl": "https://www.facebook.com/1621772776625649/posts/1747085264094399",
+      "source": "PNP Titay"
+    },
+    {
+      "id": "fb-pnp-101676331183641_1747083880761204",
+      "title": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman",
+      "summary": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman\n#ToServeandProtect",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-pnp-101676331183641_1747083880761204.jpg",
+      "publishedDate": "2026-12-12T08:10:54+0000",
+      "fullContentUrl": "https://www.facebook.com/1621772776625649/posts/1747083880761204",
+      "source": "PNP Titay"
+    },
+    {
+      "id": "fb-pnp-101676331183641_1747083220761270",
+      "title": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman",
+      "summary": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman\n#ToServeandProtect",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-pnp-101676331183641_1747083220761270.jpg",
+      "publishedDate": "2026-12-12T08:10:13+0000",
+      "fullContentUrl": "https://www.facebook.com/1621772776625649/posts/1747083220761270",
+      "source": "PNP Titay"
+    },
+    {
+      "id": "fb-pnp-101676331183641_1747082907427968",
+      "title": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman",
+      "summary": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman\n#ToServeandProtect",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-pnp-101676331183641_1747082907427968.jpg",
+      "publishedDate": "2026-12-12T08:09:50+0000",
+      "fullContentUrl": "https://www.facebook.com/1621772776625649/posts/1747082907427968",
+      "source": "PNP Titay"
+    },
+    {
+      "id": "fb-pnp-101676331183641_1747082590761333",
+      "title": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman",
+      "summary": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman\n#ToServeandProtect",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-pnp-101676331183641_1747082590761333.jpg",
+      "publishedDate": "2026-12-12T08:09:27+0000",
+      "fullContentUrl": "https://www.facebook.com/1621772776625649/posts/1747082590761333",
+      "source": "PNP Titay"
+    },
+    {
+      "id": "fb-pnp-101676331183641_1747082287428030",
+      "title": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman",
+      "summary": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman\n#ToServeandProtect",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-pnp-101676331183641_1747082287428030.jpg",
+      "publishedDate": "2026-12-12T08:09:06+0000",
+      "fullContentUrl": "https://www.facebook.com/1621772776625649/posts/1747082287428030",
+      "source": "PNP Titay"
+    },
+    {
+      "id": "fb-pnp-101676331183641_1747081947428064",
+      "title": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman",
+      "summary": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman\n#ToServeandProtect",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-pnp-101676331183641_1747081947428064.jpg",
+      "publishedDate": "2026-12-12T08:08:39+0000",
+      "fullContentUrl": "https://www.facebook.com/1621772776625649/posts/1747081947428064",
+      "source": "PNP Titay"
+    },
     {
       "id": "fb-pnp-101676331183641_1746784014124524",
       "title": "PNP: GOOD DEEDS",
@@ -539,42 +667,6 @@
       "source": "PNP Titay"
     },
     {
-      "id": "fb-pnp-101676331183641_1741967967939462",
-      "title": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman",
-      "summary": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman\n#ToServeandProtect",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-pnp-101676331183641_1741967967939462.jpg",
-      "publishedDate": "2026-12-08T11:45:06+0000",
-      "fullContentUrl": "https://www.facebook.com/1621772776625649/posts/1741967967939462",
-      "source": "PNP Titay"
-    },
-    {
-      "id": "fb-pnp-101676331183641_1741967441272848",
-      "title": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman",
-      "summary": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman\n#ToServeandProtect",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-pnp-101676331183641_1741967441272848.jpg",
-      "publishedDate": "2026-12-08T11:44:32+0000",
-      "fullContentUrl": "https://www.facebook.com/1621772776625649/posts/1741967441272848",
-      "source": "PNP Titay"
-    },
-    {
-      "id": "fb-pnp-101676331183641_1741828374620088",
-      "title": "MOBILE PATROL:",
-      "summary": "MOBILE PATROL: \n\nDecember 8, 2026 @ about 3:33 PM onwards\nPersonnel of Titay Municipal Police Station conducted intensified Mobile Patrol at Barangay Moalboal, Titay, Zamboanga Sibugay\n\n#bagongpnpparasabagongpilipinasserbisyongmabilistapatatnararamdaman \n\n“In case of emergency call 911”\n\n#domobilepatroldecember82026\n#pro9mobilepatroldecember82026\n#zsbppomobilepatroldecember82026\n#titaympsmobilepatroldecember82026",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-pnp-101676331183641_1741828374620088.jpg",
-      "publishedDate": "2026-12-08T08:59:36+0000",
-      "fullContentUrl": "https://www.facebook.com/reel/1934076998007708/",
-      "source": "PNP Titay"
-    },
-    {
-      "id": "fb-pnp-101676331183641_1741824207953838",
-      "title": "FOOT PATROL:",
-      "summary": "FOOT PATROL: \n\nDecember 8, 2026 @ about 3:45 PM onwards\nPersonnel of Titay Municipal Police Station conducted intensified Foot Patrol and distribution of flyers at  Barangay Poblacion, Titay, Zamboanga Sibugay \n\n#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman \n\n“In case of emergency call 911” \n\n#dofootpatroldecember2026 \n#pro9footpatroldecember82026\n#zsbppofootpatroldecember82026\n#titaympsfootpatroldecember82026",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-pnp-101676331183641_1741824207953838.jpg",
-      "publishedDate": "2026-12-08T08:55:24+0000",
-      "fullContentUrl": "https://www.facebook.com/reel/1192222013154500/",
-      "source": "PNP Titay"
-    },
-    {
       "id": "fb-bfp2-1002128899657876_122130699981081011",
       "title": "DISTRIBUTION OF FIRE SAFETY LEAFLETS",
       "summary": "DISTRIBUTION OF FIRE SAFETY LEAFLETS\nIN PHOTOS || On December 8, 2026, personnel of the Titay Municipal Fire Station conducted the distribution of fire safety leaflets at Poblacion, Titay, Zamboanga Sibugay. The activity aimed to disseminate essential fire prevention information, educate residents on common fire hazards, and promote awareness of precautionary measures to prevent fire incidents.\nThe activity was conducted under the leadership of SFO4 Neil P Siaron, Acting Municipal Fire Marshal.\nFor emergencies, call 911 or the Titay MFS hotline at 0965-509-0944",
@@ -611,15 +703,6 @@
       "source": "BFP Titay"
     },
     {
-      "id": "fb-pnp-101676331183641_1740580881411504",
-      "title": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman",
-      "summary": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman\n#ToServeandProtect",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-pnp-101676331183641_1740580881411504.jpg",
-      "publishedDate": "2026-12-07T08:54:11+0000",
-      "fullContentUrl": "https://www.facebook.com/1621772776625649/posts/1740580881411504",
-      "source": "PNP Titay"
-    },
-    {
       "id": "fb-bfp2-1002128899657876_122130618621081011",
       "title": "HOUSE-TO-HOUSE FIRE SAFETY SURVEY",
       "summary": "HOUSE-TO-HOUSE FIRE SAFETY SURVEY\nIN PHOTOS || On December 7, 2026, personnel of the Titay Municipal Fire Station conducted a house-to-house fire safety survey at Poblacion Titay, Zamboanga Sibugay. The activity aimed to assess household fire safety conditions, identify potential fire hazards, and raise awareness among residents on proper fire prevention practices and safety precautions to help prevent fire incidents.\nThe activity was conducted under the leadership of SFO4 Neil P Siaron, Acting Municipal Fire Marshal.\nFor emergencies, call 911 or the Titay MFS hotline at 0965-509-0944.\n#BFPRegionIX\n#TitayFireStation\n#LigtasAngMayAlam\n#FireSafetyAwareness",
@@ -654,51 +737,6 @@
       "publishedDate": "2026-12-06T21:26:07+0000",
       "fullContentUrl": "https://www.facebook.com/1069816735561654/videos/3055801404761862",
       "source": "BFP Titay"
-    },
-    {
-      "id": "fb-pnp-101676331183641_1738993634903562",
-      "title": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman",
-      "summary": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman\n#ToServeandProtect",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-pnp-101676331183641_1738993634903562.jpg",
-      "publishedDate": "2026-12-06T02:29:04+0000",
-      "fullContentUrl": "https://www.facebook.com/1621772776625649/posts/1738993634903562",
-      "source": "PNP Titay"
-    },
-    {
-      "id": "fb-pnp-101676331183641_1738992964903629",
-      "title": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman",
-      "summary": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman\n#ToServeandProtect",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-pnp-101676331183641_1738992964903629.jpg",
-      "publishedDate": "2026-12-06T02:28:26+0000",
-      "fullContentUrl": "https://www.facebook.com/1621772776625649/posts/1738992964903629",
-      "source": "PNP Titay"
-    },
-    {
-      "id": "fb-pnp-101676331183641_1738992638236995",
-      "title": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman",
-      "summary": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman\n#ToServeandProtect",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-pnp-101676331183641_1738992638236995.jpg",
-      "publishedDate": "2026-12-06T02:28:00+0000",
-      "fullContentUrl": "https://www.facebook.com/1621772776625649/posts/1738992638236995",
-      "source": "PNP Titay"
-    },
-    {
-      "id": "fb-pnp-101676331183641_1738992321570360",
-      "title": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman",
-      "summary": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman\n#ToServeandProtect",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-pnp-101676331183641_1738992321570360.jpg",
-      "publishedDate": "2026-12-06T02:27:39+0000",
-      "fullContentUrl": "https://www.facebook.com/1621772776625649/posts/1738992321570360",
-      "source": "PNP Titay"
-    },
-    {
-      "id": "fb-pnp-101676331183641_1738966338239625",
-      "title": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman",
-      "summary": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman\n#ToServeandProtect",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-pnp-101676331183641_1738966338239625.jpg",
-      "publishedDate": "2026-12-06T01:55:10+0000",
-      "fullContentUrl": "https://www.facebook.com/1621772776625649/posts/1738966338239625",
-      "source": "PNP Titay"
     },
     {
       "id": "fb-bfp-111540694644827_1171679725375354",
@@ -744,15 +782,6 @@
       "publishedDate": "2026-12-05T12:46:57+0000",
       "fullContentUrl": "https://www.facebook.com/1069816735561654/posts/1171087358767924",
       "source": "BFP Titay"
-    },
-    {
-      "id": "fb-pnp-101676331183641_1737923735010552",
-      "title": "PNP: GOOD DEEDS",
-      "summary": "PNP: GOOD DEEDS \n\nSharing kindness! Personnel of Titay MPS continue to extend care and assistance to the community through simple acts of generosity, strengthening the bond between the police and the people.\n\nLet us all be reminded that kindness is contagious. Never hesitate to lend a helping hand, share what we have, and make a difference in someone's life. Together, let us build a community where compassion and kindness always prevail!\n\n#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman\n#ToServeandProtect",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-pnp-101676331183641_1737923735010552.jpg",
-      "publishedDate": "2026-12-05T05:21:53+0000",
-      "fullContentUrl": "https://www.facebook.com/1621772776625649/posts/1737923735010552",
-      "source": "PNP Titay"
     },
     {
       "id": "fb-bfp2-1002128899657876_122130446325081011",
@@ -854,33 +883,6 @@
       "source": "BFP RIX CRS Titay"
     },
     {
-      "id": "fb-pnp-101676331183641_1736668845136041",
-      "title": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman",
-      "summary": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman\n#ToServeandProtect",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-pnp-101676331183641_1736668845136041.jpg",
-      "publishedDate": "2026-12-04T06:42:35+0000",
-      "fullContentUrl": "https://www.facebook.com/1621772776625649/posts/1736668845136041",
-      "source": "PNP Titay"
-    },
-    {
-      "id": "fb-pnp-101676331183641_1736668335136092",
-      "title": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman",
-      "summary": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman\n#ToServeandProtect",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-pnp-101676331183641_1736668335136092.jpg",
-      "publishedDate": "2026-12-04T06:41:57+0000",
-      "fullContentUrl": "https://www.facebook.com/1621772776625649/posts/1736668335136092",
-      "source": "PNP Titay"
-    },
-    {
-      "id": "fb-pnp-101676331183641_1736667841802808",
-      "title": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman",
-      "summary": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman\n#ToServeandProtect",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-pnp-101676331183641_1736667841802808.jpg",
-      "publishedDate": "2026-12-04T06:41:29+0000",
-      "fullContentUrl": "https://www.facebook.com/1621772776625649/posts/1736667841802808",
-      "source": "PNP Titay"
-    },
-    {
       "id": "fb-bfp2-1002128899657876_122130282741081011",
       "title": "HOUSE-TO-HOUSE FIRE SAFETY SURVEY",
       "summary": "HOUSE-TO-HOUSE FIRE SAFETY SURVEY\n\nIN PHOTOS || On December 4, 2026, personnel of the Titay Municipal Fire Station conducted a house-to-house fire safety survey at Poblacion Titay, Zamboanga Sibugay. The activity aimed to assess household fire safety conditions, identify potential fire hazards, and raise awareness among residents on proper fire prevention practices and safety precautions to help prevent fire incidents.\n\nThe activity was conducted under the leadership of SFO4 Neil P Siaron, Acting Municipal Fire Marshal.\n\nFor emergencies, call 911 or the Titay MFS hotline at 0965-509-0944.\n#BFPRegionIX\n#TitayFireStation\n#LigtasAngMayAlam\n#FireSafetyAwareness",
@@ -914,15 +916,6 @@
       "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp-111540694644827_1161129863485581.jpg",
       "publishedDate": "2026-12-03T22:12:29+0000",
       "fullContentUrl": "https://www.facebook.com/1069816735561654/videos/1161129863485581",
-      "source": "BFP Titay"
-    },
-    {
-      "id": "fb-bfp-111540694644827_1158511493813863",
-      "title": "𝗗𝗔𝗜𝗟𝗬 𝗠𝗢𝗥𝗡𝗜𝗡𝗚 𝗔𝗖𝗧𝗜𝗩𝗜𝗧𝗬 was conducted by Titay Municipal Fir…",
-      "summary": "𝗗𝗔𝗜𝗟𝗬 𝗠𝗢𝗥𝗡𝗜𝗡𝗚 𝗔𝗖𝗧𝗜𝗩𝗜𝗧𝗬 was conducted by Titay Municipal Fire Station personnel today 04 December 2026(Friday) headed by SFO4 Neil P Siaron, Acting Municipal Fire Marshal.\n\nThe activity includes: \n🔥 Physical Conditioning Exercise\n🔥 Cleaning of AOR/Fire Engine\n🔥 Skills Enhancement\nThis is purposely done to exhibit personnel's active preparation in case of emergency and fire calls.\n𝗗𝗜𝗦𝗖𝗟𝗔𝗜𝗠𝗘𝗥: Please note no copyright infringement is intended, and I do not own nor claim to own any of the original song used in this video.\n#SaPagiwasSaSunogDikaNagiisa \n#EverydayIsFirePreventionDay \n#FireSafetyTips\nOperasyon Nueve\nBfp Zamboanga Sibugay PO",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp-111540694644827_1158511493813863.jpg",
-      "publishedDate": "2026-12-03T21:25:42+0000",
-      "fullContentUrl": "https://www.facebook.com/1069816735561654/videos/1158511493813863",
       "source": "BFP Titay"
     },
     {
