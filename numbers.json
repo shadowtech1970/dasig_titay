@@ -1,5 +1,5 @@
 {
-  "version": "1.0.203",
+  "version": "1.0.204",
   "hotlines": [
     {
       "Hotline": "BFP",
@@ -33,6 +33,20 @@
     }
   ],
   "advertisements": [
+    {
+      "id": "fb-751559508033473_122204977730935139",
+      "title": "A WEARABLE EXPRESSION OF SUBANEN HERITAGE.",
+      "description": "A WEARABLE EXPRESSION OF SUBANEN HERITAGE.\n\nInspired by the rich cultural identity of the Subanen people, this design celebrates the beauty of our local heritage through intricate patterns, vibrant colors, and traditional-inspired beadwork.\n\nEvery detail reflects our appreciation for the culture, artistry, and traditions that make our community unique. More than just an attire, it is a symbol of cultural pride and our commitment to promoting and preserving the heritage of Titay.\n\nHonoring our roots. Celebrating our identity. Showcasing Titay to the world.\n\n#DASIGTITAY #TitayTourism #SubanenHeritage #CulturalPride",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-751559508033473_122204977730935139.jpg",
+      "targetUrl": "https://www.facebook.com/122185088246935139/posts/122204977730935139"
+    },
+    {
+      "id": "fb-751559508033473_122204961440935139",
+      "title": "A CLEANER TITAY, A BETTER COMMUNITY!🍀",
+      "description": "A CLEANER TITAY, A BETTER COMMUNITY!🍀\n\nMayor DONRIO Martinez-Castillo continues to demonstrate her strong commitment to maintaining a clean, green, and healthy Municipality of Titay.\n\nThrough collective action and responsible environmental practices, we can build a cleaner and more sustainable community for every Titayanon.\n\nTogether, let us keep Titay clean!🚮🗑️\n\n#DASIGTITAY",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-751559508033473_122204961440935139.jpg",
+      "targetUrl": "https://www.facebook.com/reel/1171312848603944/"
+    },
     {
       "id": "fb-751559508033473_122204775716935139",
       "title": "🎄 DISKWENTO CARAVAN 2026: NOCHE BUENA EDITION 🎄",
@@ -158,23 +172,36 @@
       "description": "Thank you, Madi Telma!\n\nDasig Titay with Mayora DONRIO Martinez-Castillo.❤️\n\n#DASIGTITAY",
       "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-751559508033473_122202784652935139.jpg",
       "targetUrl": "https://www.facebook.com/122185088246935139/posts/122202784652935139"
-    },
-    {
-      "id": "fb-751559508033473_122202782786935139",
-      "title": "Fireworks Display at the Municipality of Titay!🎆",
-      "description": "Fireworks Display at the Municipality of Titay!🎆\n\nDASIG TITAY WITH MAYORA DONRIO Martinez-Castillo.❤️\n\n#DASIGTITAY",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-751559508033473_122202782786935139.jpg",
-      "targetUrl": "https://www.facebook.com/reel/1186847477117685/"
-    },
-    {
-      "id": "fb-751559508033473_122202729878935139",
-      "title": "What a crowd!🎆🎇",
-      "description": "What a crowd!🎆🎇\n\nTitayanons came in full force for last night’s PASKO sa Titay 2026! The Municipal Park was filled with people, laughter, and the warmth of the Christmas season. Truly, the spirit of Christmas is alive in Titay!\n\nDaghang salamat, Mayor DONRIO Martinez-Castillo, for making moments like these possible and for bringing the community together.\n\nPASKO sa Titay 2026!❤️\n\n#DASIGTITAY",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-751559508033473_122202729878935139.jpg",
-      "targetUrl": "https://www.facebook.com/122185088246935139/posts/122202729878935139"
     }
   ],
   "newsArticles": [
+    {
+      "id": "fb-bfp-111540694644827_1183649994178327",
+      "title": "Titay Municipal Fire Station personnel conducted road nightwatch and firetruck…",
+      "summary": "Titay Municipal Fire Station personnel conducted road nightwatch and firetruck visibility operations during the Simbang Gabi observance on December 16, 2026, to promote public safety and ensure emergency response readiness. The activity aimed to help maintain a safe environment for churchgoers and motorists, while providing immediate assistance in case of fire or other emergencies during the Christmas season.",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp-111540694644827_1183649994178327.jpg",
+      "publishedDate": "2026-12-16T19:56:13+0000",
+      "fullContentUrl": "https://www.facebook.com/1069816735561654/posts/1183649994178327",
+      "source": "BFP Titay"
+    },
+    {
+      "id": "fb-bfp-111540694644827_1183646200845373",
+      "title": "KEEPING THE COMMUNITY SAFE THIS CHRISTMAS: TITAY MFS CONDUCTS ROAD NIGHTWATCH A…",
+      "summary": "KEEPING THE COMMUNITY SAFE THIS CHRISTMAS: TITAY MFS CONDUCTS ROAD NIGHTWATCH AND FIRETRUCK VISIBILITY DURING SIMBANG GABI\n\nTitay Municipal Fire Station personnel conducted road nightwatch and firetruck visibility operations during the Simbang Gabi observance on December 15, 2026, to promote public safety and ensure emergency response readiness. The activity aimed to help maintain a safe environment for churchgoers and motorists, while providing immediate assistance in case of fire or other emergencies during the Christmas season.",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp-111540694644827_1183646200845373.jpg",
+      "publishedDate": "2026-12-16T19:51:30+0000",
+      "fullContentUrl": "https://www.facebook.com/1069816735561654/posts/1183646200845373",
+      "source": "BFP Titay"
+    },
+    {
+      "id": "fb-pnp-101676331183641_1752204100249182",
+      "title": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman",
+      "summary": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman\n#ToServeandProtect",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-pnp-101676331183641_1752204100249182.jpg",
+      "publishedDate": "2026-12-16T15:33:56+0000",
+      "fullContentUrl": "https://www.facebook.com/1621772776625649/posts/1752204100249182",
+      "source": "PNP Titay"
+    },
     {
       "id": "fb-bfp2-1002128899657876_122131386705081011",
       "title": "HOUSE-TO-HOUSE FIRE SAFETY SURVEY",
@@ -560,15 +587,6 @@
       "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-pnp-101676331183641_1747083880761204.jpg",
       "publishedDate": "2026-12-12T08:10:54+0000",
       "fullContentUrl": "https://www.facebook.com/1621772776625649/posts/1747083880761204",
-      "source": "PNP Titay"
-    },
-    {
-      "id": "fb-pnp-101676331183641_1747083220761270",
-      "title": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman",
-      "summary": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman\n#ToServeandProtect",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-pnp-101676331183641_1747083220761270.jpg",
-      "publishedDate": "2026-12-12T08:10:13+0000",
-      "fullContentUrl": "https://www.facebook.com/1621772776625649/posts/1747083220761270",
       "source": "PNP Titay"
     },
     {
