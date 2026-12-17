@@ -1,5 +1,5 @@
 {
-  "version": "1.0.205",
+  "version": "1.0.206",
   "hotlines": [
     {
       "Hotline": "BFP",
@@ -165,16 +165,18 @@
       "description": "Fresh!❤️\n\n#DASIGTITAY",
       "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-751559508033473_122202809012935139.jpg",
       "targetUrl": "https://www.facebook.com/reel/1828585598213482/"
-    },
-    {
-      "id": "fb-751559508033473_122202784652935139",
-      "title": "Thank you, Madi Telma!",
-      "description": "Thank you, Madi Telma!\n\nDasig Titay with Mayora DONRIO Martinez-Castillo.❤️\n\n#DASIGTITAY",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-751559508033473_122202784652935139.jpg",
-      "targetUrl": "https://www.facebook.com/122185088246935139/posts/122202784652935139"
     }
   ],
   "newsArticles": [
+    {
+      "id": "fb-bfp-111540694644827_1183654137511246",
+      "title": "Titay Municipal Fire Station personnel conducted road nightwatch and firetruck…",
+      "summary": "Titay Municipal Fire Station personnel conducted road nightwatch and firetruck visibility operations during the Simbang Gabi observance on December 17, 2026, to promote public safety and ensure emergency response readiness. The activity aimed to help maintain a safe environment for churchgoers and motorists, while providing immediate assistance in case of fire or other emergencies during the Christmas season",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp-111540694644827_1183654137511246.jpg",
+      "publishedDate": "2026-12-17T11:00:07+0000",
+      "fullContentUrl": "https://www.facebook.com/1069816735561654/posts/1183654137511246",
+      "source": "BFP Titay"
+    },
     {
       "id": "fb-pnp-101676331183641_1752729606863298",
       "title": "#BagongPNPparasaBagongPilipinasSerbisyongMabilisTapatatNararamdaman",
@@ -920,15 +922,6 @@
       "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp-111540694644827_1171596632050330.jpg",
       "publishedDate": "2026-12-05T22:59:00+0000",
       "fullContentUrl": "https://www.facebook.com/1069816735561654/posts/1171596632050330",
-      "source": "BFP Titay"
-    },
-    {
-      "id": "fb-bfp-111540694644827_1171087358767924",
-      "title": "𝗘𝗠𝗘𝗥𝗚𝗘𝗡𝗖𝗬 𝗠𝗘𝗗𝗜𝗖𝗔𝗟 𝗥𝗘𝗦𝗣𝗢𝗡𝗦𝗘 (𝗩𝗘𝗛𝗜𝗖𝗨𝗟𝗔𝗥 𝗔𝗖𝗖𝗜…",
-      "summary": "𝗘𝗠𝗘𝗥𝗚𝗘𝗡𝗖𝗬 𝗠𝗘𝗗𝗜𝗖𝗔𝗟 𝗥𝗘𝗦𝗣𝗢𝗡𝗦𝗘 (𝗩𝗘𝗛𝗜𝗖𝗨𝗟𝗔𝗥 𝗔𝗖𝗖𝗜𝗗𝗘𝗡𝗧)\n𝗜𝗡 𝗣𝗛𝗢𝗧𝗢𝗦 ||\n       BFP Ambulance LIVA 1, Shift A, Titay Municipal Fire Station, Titay, Zamboanga Sibugay Province, Region IX.Emergency Medical Response at Barangay Namnama, Titay, Zamboanga Sibugay Province.The responding team conducted a scene safety assessment to ensure that the area was safe and secure before approaching the patient. \n        One male patient was found lying in a canal beside the highway, with a suspected head injury and a laceration on the upper lip.The responding team applied a cervical collar to provide cervical spine stabilization. Direct pressure was applied to the injured area to control the bleeding. The patient was carefully transferred onto a spine board to ensure proper immobilization and safe extrication.\n          The patient was transported via BFP Ambulance LIVA 1 to Dr. George T. Hofer Medical Center, Barangay Tenan, Ipil, Zamboanga Sibugay, for further medical evaluation and management.Upon arrival at Dr. George T. Hofer Medical Center, the patient was safely transferred and properly endorsed to the attending medical personnel. The responding team provided a comprehensive turnover of the patient's condition, assessment findings, and interventions performed to ensure continuity of care and further medical management.\n\n𝐅𝐨𝐫 𝐞𝐦𝐞𝐫𝐠𝐞𝐧𝐜𝐢𝐞𝐬, 𝐜𝐚𝐥𝐥 𝟗𝟏𝟏 𝐨𝐫 𝐭𝐡𝐞 𝐓𝐢𝐭𝐚𝐲 𝐌𝐅𝐒 𝐡𝐨𝐭𝐥𝐢𝐧𝐞 𝐚𝐭 𝟎𝟗𝟔𝟓-𝟓𝟎𝟗-𝟎𝟗𝟒𝟒.",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp-111540694644827_1171087358767924.jpg",
-      "publishedDate": "2026-12-05T12:46:57+0000",
-      "fullContentUrl": "https://www.facebook.com/1069816735561654/posts/1171087358767924",
       "source": "BFP Titay"
     },
     {
