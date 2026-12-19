@@ -1,5 +1,5 @@
 {
-  "version": "1.0.209",
+  "version": "1.0.210",
   "hotlines": [
     {
       "Hotline": "BFP",
@@ -33,6 +33,41 @@
     }
   ],
   "advertisements": [
+    {
+      "id": "fb-751559508033473_122205431528935139",
+      "title": "The crowd is full tonight. Thank you Mayora DONRIO Martinez-Castillo.❤️☝️",
+      "description": "The crowd is full tonight. Thank you Mayora DONRIO Martinez-Castillo.❤️☝️",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-751559508033473_122205431528935139.jpg",
+      "targetUrl": "https://www.facebook.com/reel/4135639666745750/"
+    },
+    {
+      "id": "fb-751559508033473_122205430484935139",
+      "title": "Our special guest, Mr. Alcher Arizona.",
+      "description": "Our special guest, Mr. Alcher Arizona.\n\n#DASIGTITAY",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-751559508033473_122205430484935139.jpg",
+      "targetUrl": "https://www.facebook.com/reel/1189265573800132/"
+    },
+    {
+      "id": "fb-751559508033473_122205430478935139",
+      "title": "CHRISTMAS ELEGANZA!❤️",
+      "description": "CHRISTMAS ELEGANZA!❤️\n\nDasig Titay with Mayora DONRIO Martinez-Castillo.\n\n#DASIGTITAY",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-751559508033473_122205430478935139.jpg",
+      "targetUrl": "https://www.facebook.com/reel/2329772157755546/"
+    },
+    {
+      "id": "fb-751559508033473_122205428120935139",
+      "title": "QUEEN OF THE HOLIDAYS 2026 | GRAND PRODUCTION NUMBER",
+      "description": "QUEEN OF THE HOLIDAYS 2026 | GRAND PRODUCTION NUMBER \n\n#DASIGTITAY",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-751559508033473_122205428120935139.jpg",
+      "targetUrl": "https://www.facebook.com/reel/2238696306742167/"
+    },
+    {
+      "id": "fb-751559508033473_122205418022935139",
+      "title": "QUEEN OF THE HOLIDAYS 2026 | MAYOR DONRIO Martinez-Castillo.❤️☝️",
+      "description": "QUEEN OF THE HOLIDAYS 2026 | MAYOR DONRIO Martinez-Castillo.❤️☝️\n\n#DASIGTITAY",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-751559508033473_122205418022935139.jpg",
+      "targetUrl": "https://www.facebook.com/reel/1487230052820815/"
+    },
     {
       "id": "fb-751559508033473_122205366314935139",
       "title": "QUEEN OF THE HOLIDAYS 2026 ✨👑",
@@ -158,44 +193,27 @@
       "description": "Night of Praise.🤍🫂\n\nThank you, Mayora DONRIO Martinez-Castillo. When we live both in faith and in love blessings will continue to shower us.\n\n#DASIGTITAY",
       "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-751559508033473_122204172200935139.jpg",
       "targetUrl": "https://www.facebook.com/reel/1026960720490958/"
-    },
-    {
-      "id": "fb-751559508033473_122204166494935139",
-      "title": "❤️",
-      "description": "❤️",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-751559508033473_122204166494935139.jpg",
-      "targetUrl": "https://www.facebook.com/122185088246935139/posts/122204166494935139"
-    },
-    {
-      "id": "fb-751559508033473_122204163146935139",
-      "title": "Night of Praise happening tonight, December 11, 2026 at Titay Municipal Park.",
-      "description": "Night of Praise happening tonight, December 11, 2026 at Titay Municipal Park.\n\nJoin us as we celebrate and praise the Lord. Thank you Mayora DONRIO Martinez.❤️\n\n#DASIGTITAY",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-751559508033473_122204163146935139.jpg",
-      "targetUrl": "https://www.facebook.com/reel/4720666214870342/"
-    },
-    {
-      "id": "fb-751559508033473_122204107796935139",
-      "title": "QUEEN OF THE HOLIDAYS 2026 ✨",
-      "description": "QUEEN OF THE HOLIDAYS 2026 ✨\n\nThe magic, glamour, and festive spirit of Christmas come alive as our Queens take center stage!\n\nGet ready for a night of beauty, confidence, creativity, and holiday magic as we celebrate the fabulous Queens of the Holidays!\n\nCatch them live on December 19, 2026, 6:00 PM at Titay Municipal Park.\n\nDASIG TITAY with MAYORA DONRIO! ❤️\n\n#DASIGTITAY",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-751559508033473_122204107796935139.jpg",
-      "targetUrl": "https://www.facebook.com/reel/1173477632088261/"
-    },
-    {
-      "id": "fb-751559508033473_122203862270935139",
-      "title": "A Night of a Million Fantasies.🪽🧚🧜‍♀️",
-      "description": "A Night of a Million Fantasies.🪽🧚🧜‍♀️\n\n#DASIGTITAY",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-751559508033473_122203862270935139.jpg",
-      "targetUrl": "https://www.facebook.com/reel/3069454766803410/"
-    },
-    {
-      "id": "fb-751559508033473_122203580084935139",
-      "title": "Today, December 8, we commemorate the Feast of the Immaculate Conception of the…",
-      "description": "Today, December 8, we commemorate the Feast of the Immaculate Conception of the Blessed Virgin Mary, the Principal Patroness of the Philippines.\n\nPursuant to Republic Act No. 10966, this day is declared a special non-working holiday throughout the country in honor of the Blessed Virgin Mary.\n\nMay her example of faith, humility, and devotion inspire us to live with kindness, compassion, and love for one another.\n\nMary, conceived without sin, pray for us. 🙏\n\n#DASIGTITAY",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-751559508033473_122203580084935139.jpg",
-      "targetUrl": "https://www.facebook.com/122185088246935139/posts/122203580084935139"
     }
   ],
   "newsArticles": [
+    {
+      "id": "fb-bfp2-1002128899657876_122131664661081011",
+      "title": "𝐒𝐇𝐀𝐑𝐈𝐍𝐆 𝐓𝐇𝐄 𝐒𝐏𝐈𝐑𝐈𝐓 𝐎𝐅 𝐂𝐇𝐑𝐈𝐒𝐓𝐌𝐀𝐒: 𝐍𝐎𝐂𝐇𝐄 𝐁𝐔𝐄𝐍…",
+      "summary": "𝐒𝐇𝐀𝐑𝐈𝐍𝐆 𝐓𝐇𝐄 𝐒𝐏𝐈𝐑𝐈𝐓 𝐎𝐅 𝐂𝐇𝐑𝐈𝐒𝐓𝐌𝐀𝐒: 𝐍𝐎𝐂𝐇𝐄 𝐁𝐔𝐄𝐍𝐀 𝐏𝐀𝐂𝐊𝐀𝐆𝐄 𝐃𝐈𝐒𝐓𝐑𝐈𝐁𝐔𝐓𝐈𝐎𝐍\n\nIN PHOTOS | On December 19, 2026, personnel of the Titay Municipal Fire Station shared the joy and blessings of the Christmas season through the distribution of Noche Buena packages to residents of Barangay Palomoc, Titay, Zamboanga Sibugay.\n\nThis meaningful initiative aimed to extend assistance to families and bring warmth, happiness, and hope as they prepare to celebrate Christmas. More than just sharing goods, the activity reflects the spirit of generosity, compassion, and solidarity that makes the holiday season truly meaningful.\n\nThrough this simple act of kindness, the Titay Municipal Fire Station continues to uphold its commitment to community service, demonstrating that public service goes beyond responding to emergencies—it also means reaching out and making a positive difference in people's lives.\n\nMay the spirit of giving bring joy and blessings to every home. Merry Christmas!\n\nFor emergencies, call 911 or the Titay MFS hotline at 0965-509-0944.",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp2-1002128899657876_122131664661081011.jpg",
+      "publishedDate": "2026-12-19T12:32:53+0000",
+      "fullContentUrl": "https://www.facebook.com/122120351655081011/posts/122131664661081011",
+      "source": "BFP RIX CRS Titay"
+    },
+    {
+      "id": "fb-bfp2-1002128899657876_122131661619081011",
+      "title": "𝐒𝐇𝐀𝐑𝐈𝐍𝐆 𝐉𝐎𝐘 𝐓𝐇𝐑𝐎𝐔𝐆𝐇 𝐆𝐈𝐕𝐈𝐍𝐆: 𝐅𝐑𝐄𝐄 𝐓𝐎𝐘𝐒 𝐅𝐎𝐑 𝐓\ud835…",
+      "summary": "𝐒𝐇𝐀𝐑𝐈𝐍𝐆 𝐉𝐎𝐘 𝐓𝐇𝐑𝐎𝐔𝐆𝐇 𝐆𝐈𝐕𝐈𝐍𝐆: 𝐅𝐑𝐄𝐄 𝐓𝐎𝐘𝐒 𝐅𝐎𝐑 𝐓𝐇𝐄 𝐂𝐇𝐈𝐋𝐃𝐑𝐄𝐍 𝐎𝐅 𝐓𝐈𝐓𝐀𝐘\n\nIN PHOTOS | On December 15, 2026, personnel of the Titay Municipal Fire Station shared the spirit of Christmas by giving free toys to the children of Titay during an activity held at the Titay Municipal Hall Grounds, Titay, Zamboanga Sibugay.\n\nThis simple yet meaningful gesture aimed to bring smiles, happiness, and excitement to the children while spreading the true spirit of Christmas through kindness, generosity, and community service.\n\nThrough this initiative, the Titay Municipal Fire Station continues to demonstrate that its commitment to public service goes beyond fire protection and emergency response—it also extends to touching lives and bringing joy to the community, especially to the young generation.\n\nA little gift can create a big smile. Merry Christmas, Titay! ❤️🎁\n\nFor emergencies, call 911 or the Titay MFS hotline at 0965-509-0944.",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp2-1002128899657876_122131661619081011.jpg",
+      "publishedDate": "2026-12-19T12:00:44+0000",
+      "fullContentUrl": "https://www.facebook.com/122120351655081011/posts/122131661619081011",
+      "source": "BFP RIX CRS Titay"
+    },
     {
       "id": "fb-pnp-101676331183641_1755052676630991",
       "title": "#BagongPNPparasaBagongPilipinas:SerbisyongMabilisTapatatNararamdaman",
@@ -630,8 +648,8 @@
     },
     {
       "id": "fb-bfp2-1002128899657876_122131283307081011",
-      "title": "🎶🎄 A little Christmas music, a lot of holiday cheer! Spreading joy and warmth…",
-      "summary": "🎶🎄 A little Christmas music, a lot of holiday cheer! Spreading joy and warmth through songs this Christmas season. ❤️\n\nMerry Christmas from Titay MFS! 🔥🎅",
+      "title": "BUMBERO NYO, NAMAMASKO PO",
+      "summary": "BUMBERO NYO, NAMAMASKO PO\n\n🎶🎄 A little Christmas music, a lot of holiday cheer! Spreading joy and warmth through songs this Christmas season. ❤️\n\nMerry Christmas from Titay MFS! 🔥🎅",
       "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp2-1002128899657876_122131283307081011.jpg",
       "publishedDate": "2026-12-15T04:50:16+0000",
       "fullContentUrl": "https://www.facebook.com/reel/1440163021441122/",
@@ -968,24 +986,6 @@
       "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp2-1002128899657876_122130615525081011.jpg",
       "publishedDate": "2026-12-07T03:32:03+0000",
       "fullContentUrl": "https://www.facebook.com/122120351655081011/posts/122130615525081011",
-      "source": "BFP RIX CRS Titay"
-    },
-    {
-      "id": "fb-bfp2-1002128899657876_122130446325081011",
-      "title": "SUPPORTING LOCAL BUSINESSES, PROMOTING SAFETY: TITAY MFS VISITS ARTEMIO’S HERIT…",
-      "summary": "SUPPORTING LOCAL BUSINESSES, PROMOTING SAFETY: TITAY MFS VISITS ARTEMIO’S HERITAGE ECOFARM\n\nTitay Municipal Fire Station, headed by SFO4 Neil P Siaron, visited and promoted a local café and conducted a fire safety assessment at Artemio’s Heritage Ecofarm as part of the Bumbero Tourist Officer initiative under the Oplan Ligtas Pamayanan (OLP) Program. The activity aimed to support local tourism and businesses while checking the establishment’s fire protection measures and identifying potential fire hazards to help ensure the safety of its staff and visitors.",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp2-1002128899657876_122130446325081011.jpg",
-      "publishedDate": "2026-12-05T04:26:13+0000",
-      "fullContentUrl": "https://www.facebook.com/122120351655081011/posts/122130446325081011",
-      "source": "BFP RIX CRS Titay"
-    },
-    {
-      "id": "fb-bfp2-1002128899657876_122130444885081011",
-      "title": "PRESERVING NATURE, PROMOTING TOURISM: TITAY MFS CONDUCTS CLEANUP DRIVE AT TAGBI…",
-      "summary": "PRESERVING NATURE, PROMOTING TOURISM: TITAY MFS CONDUCTS CLEANUP DRIVE AT TAGBILAT FALLS\n\nAs part of its Social, Environmental, and Humanitarian Support Activities (SEHSA) initiative under the Oplan Ligtas Pamayanan (OLP) Program, Titay Municipal Fire Station personnel conducted a cleanup drive at Tagbilat Falls, one of Titay’s local tourist destinations. The activity aimed to preserve the natural beauty of the area, promote environmental responsibility, and help maintain a clean, safe, and welcoming environment for tourists and visitors.",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp2-1002128899657876_122130444885081011.jpg",
-      "publishedDate": "2026-12-05T04:16:56+0000",
-      "fullContentUrl": "https://www.facebook.com/122120351655081011/posts/122130444885081011",
       "source": "BFP RIX CRS Titay"
     },
     {
