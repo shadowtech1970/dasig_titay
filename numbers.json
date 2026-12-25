@@ -1,5 +1,5 @@
 {
-  "version": "1.0.221",
+  "version": "1.0.222",
   "hotlines": [
     {
       "Hotline": "BFP",
@@ -33,6 +33,13 @@
     }
   ],
   "advertisements": [
+    {
+      "id": "fb-751559508033473_122206353962935139",
+      "title": "The Christmas Spirit is felt and present here in the Municipality of Titay!🎄",
+      "description": "The Christmas Spirit is felt and present here in the Municipality of Titay!🎄\n\nLaag na, Titayanons! Dasig Titay with Mayora DONRIO Martinez-Castillo!❤️☝️\n\n#DASIGTITAY",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-751559508033473_122206353962935139.jpg",
+      "targetUrl": "https://www.facebook.com/reel/1916533899532979/"
+    },
     {
       "id": "fb-751559508033473_122206182992935139",
       "title": "A season of hope, love, and gratitude. May this Christmas bring joy to every ho…",
@@ -186,20 +193,6 @@
       "description": "TITAYANONS, SEE YOU ON DECEMBER 18!💜🫰\n\nWe warmly invite everyone to join us for the GOVERNOR’S NIGHT this December 18, 2026, at 6:00 PM, Titay Municipal Park!\n\nLet us come together for a night of celebration, music, and thanksgiving as we share this special occasion with our fellow Titayanons.\n\nOur heartfelt gratitude to Governor Ann K. Hofer for her generosity, thoughtfulness, and continued support for the Municipality of Titay. Your kindness in sharing this celebration with our people is truly appreciated. Daghang salamat, Governor Ann!\n\nTo our beloved Mayor DONRIO Martinez-Castillo, thank you for always finding ways to bring joy and meaningful experiences to our community. Your continued commitment to making our people feel valued and remembered makes celebrations like this even more special.\n\nSee you all, Titayanons! Let us make this a memorable night together!\n\nGOVERNOR’S NIGHT 2026\nDecember 18, 2026 | 6:00 PM\nTitay Municipal Park\n\nDASIG TITAY, LAMBO PA SIBUGAY!\n\n#DASIGTITAY",
       "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-751559508033473_122204652602935139.jpg",
       "targetUrl": "https://www.facebook.com/122185088246935139/posts/122204652602935139"
-    },
-    {
-      "id": "fb-751559508033473_122204640920935139",
-      "title": "A RECOGNITION OF COMMITMENT, A CELEBRATION OF SERVICE!",
-      "description": "A RECOGNITION OF COMMITMENT, A CELEBRATION OF SERVICE!\n\nThe Municipality of Titay Tourism Division Office is honored to receive the Excellence in FBSE Institutionalization Award during the 2026 Department of Tourism – Zamboanga Peninsula Regional Tourism Awards.\n\nWe also received a Certificate of Appreciation in recognition of our continued support, cooperation, and active collaboration in advancing tourism development initiatives in the region.\n\nOur heartfelt gratitude to Mayor DONRIO Martinez-Castillo for her unwavering support, leadership, and commitment to strengthening tourism in our municipality. This recognition reflects the importance of her continued efforts in building a culture of genuine Filipino hospitality and excellence in public service.\n\nTo the Department of Tourism Region IX, headed by Regional Director Dara Cataluña, thank you for this meaningful recognition and for inspiring us to do more.\n\nThis achievement belongs to everyone working together to make Titay a destination worth discovering and celebrating.\n\nPadayon sa pagDASIG, Titay!\n\nTruly, DASIG TITAY!\n\n#DASIGTITAY",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-751559508033473_122204640920935139.jpg",
-      "targetUrl": "https://www.facebook.com/122185088246935139/posts/122204640920935139"
-    },
-    {
-      "id": "fb-751559508033473_122204453324935139",
-      "title": "Congratulations, Queen Mayumi Penales! 👑",
-      "description": "Congratulations, Queen Mayumi Penales! 👑\n\nA proud moment for the Municipality of Titay!\n\nQueen Mayumi Penales, proudly representing DASIG TITAY, has been crowned QUEEN KALAMANSI GRAND WINNER!\n\nYour grace, confidence, and dedication have brought pride and honor to our municipality. You have truly shown the beauty, talent, and shining spirit of a true queen.\n\nTitay is proud of you!\n\nDASIG TITAY with Mayora DONRIO Martinez-Castillo.\n\n#DASIGTITAY",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-751559508033473_122204453324935139.jpg",
-      "targetUrl": "https://www.facebook.com/122185088246935139/posts/122204453324935139"
     }
   ],
   "newsArticles": [
