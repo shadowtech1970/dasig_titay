@@ -1,5 +1,5 @@
 {
-  "version": 818,
+  "version": 820,
   "alerts": [
     {
       "id": "eq-2026-12-15T17108.83122.18",
@@ -827,21 +827,6 @@
     }
   ],
   "seen": [
-    "2026-11-16T21:53|9.70|126.26",
-    "2026-11-16T20:58|17.98|122.50",
-    "2026-11-16T20:21|7.59|122.12",
-    "2026-11-16T20:11|9.69|126.25",
-    "2026-11-16T20:11|11.79|125.23",
-    "2026-11-16T20:04|15.25|121.99",
-    "2026-11-18T08:11|13.62|121.69",
-    "2026-11-18T07:33|13.53|121.44",
-    "2026-11-18T07:14|6.36|127.47",
-    "2026-11-18T05:30|5.45|125.37",
-    "2026-11-18T04:32|8.53|127.42",
-    "2026-11-18T04:03|16.21|119.95",
-    "2026-11-18T03:02|16.22|119.79",
-    "2026-11-18T02:43|12.17|125.38",
-    "2026-11-18T02:19|11.55|123.75",
     "2026-11-18T02:19|10.94|124.00",
     "2026-11-18T02:19|16.21|120.66",
     "2026-11-18T02:03|17.99|120.81",
@@ -4826,7 +4811,22 @@
     "2026-12-30T18:34|9.13|126.22",
     "2026-12-30T17:10|15.32|119.25",
     "2026-12-30T16:58|10.13|124.98",
-    "2026-12-30T16:45|10.16|124.96"
+    "2026-12-30T16:45|10.16|124.96",
+    "2026-12-31T22:10|15.58|120.03",
+    "2026-12-31T22:05|12.87|123.05",
+    "2026-12-31T20:58|15.37|119.41",
+    "2026-12-31T20:54|10.95|123.95",
+    "2026-12-31T20:32|11.12|124.17",
+    "2026-12-31T18:49|18.97|120.38",
+    "2026-12-31T18:18|5.89|124.46",
+    "2026-12-31T18:10|9.13|126.30",
+    "2026-12-31T18:10|18.58|121.46",
+    "2026-12-31T18:01|9.62|126.31",
+    "2026-12-31T17:52|17.40|120.77",
+    "2026-12-31T17:33|16.46|121.05",
+    "2026-12-31T13:22|11.14|126.45",
+    "2026-12-31T00:15|5.91|125.30",
+    "2026-12-30T19:42|9.34|126.28"
   ],
   "health": {
     "phivolcs": "ok",
@@ -4899,9 +4899,21 @@
       "dropped implausible event: older than 30 days",
       "dropped implausible event: older than 30 days",
       "dropped implausible event: older than 30 days",
+      "dropped implausible event: older than 30 days",
+      "dropped implausible event: older than 30 days",
+      "dropped implausible event: older than 30 days",
+      "dropped implausible event: older than 30 days",
+      "dropped implausible event: older than 30 days",
+      "dropped implausible event: older than 30 days",
+      "dropped implausible event: older than 30 days",
+      "dropped implausible event: older than 30 days",
+      "dropped implausible event: older than 30 days",
+      "dropped implausible event: older than 30 days",
+      "dropped implausible event: older than 30 days",
+      "dropped implausible event: older than 30 days",
       "dropped implausible event: older than 30 days"
     ],
     "pagasa": "ok",
-    "checked_at": "2026-12-31T17:06:03.958Z"
+    "checked_at": "2026-12-31T22:46:52.938Z"
   }
 }
