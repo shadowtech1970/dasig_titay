@@ -1,5 +1,5 @@
 {
-  "version": "1.0.234",
+  "version": "1.0.235",
   "hotlines": [
     {
       "Hotline": "BFP",
@@ -210,6 +210,33 @@
     }
   ],
   "newsArticles": [
+    {
+      "id": "fb-bfp2-1002128899657876_122132688279081011",
+      "title": "DISTRIBUTION OF FIRE SAFETY LEAFLETS",
+      "summary": "DISTRIBUTION OF FIRE SAFETY LEAFLETS\n\nIN PHOTOS || On January 1, 2027, personnel of the Titay Municipal Fire Station conducted the distribution of fire safety leaflets at Poblacion, Titay, Zamboanga Sibugay. The activity aimed to disseminate essential fire prevention information, educate residents on common fire hazards, and promote awareness of precautionary measures to prevent fire incidents.\nThe activity was conducted under the leadership of SFO4 Neil P Siaron, Acting Municipal Fire Marshal.\n\nFor emergencies, call 911 or the Titay MFS hotline at 0965-509-0944",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp2-1002128899657876_122132688279081011.jpg",
+      "publishedDate": "2027-01-01T02:38:14+0000",
+      "fullContentUrl": "https://www.facebook.com/122120351655081011/posts/122132688279081011",
+      "source": "BFP RIX CRS Titay"
+    },
+    {
+      "id": "fb-bfp2-1002128899657876_122132686293081011",
+      "title": "HOUSE-TO-HOUSE FIRE SAFETY SURVEY",
+      "summary": "HOUSE-TO-HOUSE FIRE SAFETY SURVEY\n\nIN PHOTOS || On January 1, 2027, personnel of the Titay Municipal Fire Station conducted a house-to-house fire safety survey at  Poblacion, Zamboanga Sibugay. The activity aimed to assess household fire safety conditions, identify potential fire hazards, and raise awareness among residents on proper fire prevention practices and safety precautions to help prevent fire incidents.\n\nThe activity was conducted under the leadership of SFO4 Neil P Siaron, Acting Municipal Fire Marshal.\n\nFor emergencies, call 911 or the Titay MFS hotline at 0965-509-0944",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp2-1002128899657876_122132686293081011.jpg",
+      "publishedDate": "2027-01-01T02:32:19+0000",
+      "fullContentUrl": "https://www.facebook.com/122120351655081011/posts/122132686293081011",
+      "source": "BFP RIX CRS Titay"
+    },
+    {
+      "id": "fb-bfp-111540694644827_1200070575869602",
+      "title": "DAILY FORMATION",
+      "summary": "DAILY FORMATION \nOn January 01, 2027, personnel of the Titay Municipal Fire Station conducted its Daily Formation and Rank Inspection to reinforce discipline, professionalism, accountability, and operational readiness among personnel.\nThe activity also served as an opportunity to remind everyone to remain vigilant, especially during the holiday season, and to continue providing prompt and efficient emergency response and fire protection services to the community.\nStay alert. Stay disciplined. Serve with commitment!\nFor emergencies, call 911 or the Titay MFS hotline at 0965-509-0944.",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp-111540694644827_1200070575869602.jpg",
+      "publishedDate": "2027-01-01T01:42:45+0000",
+      "fullContentUrl": "https://www.facebook.com/1069816735561654/posts/1200070575869602",
+      "source": "BFP Titay"
+    },
     {
       "id": "fb-pnp-101676331183641_1769276835208575",
       "title": "MOTORCYCLE PATROL:",
@@ -868,15 +895,6 @@
       "source": "BFP RIX CRS Titay"
     },
     {
-      "id": "fb-bfp-111540694644827_1190210740188919",
-      "title": "𝐃𝐀𝐈𝐋𝐘 𝐅𝐎𝐑𝐌𝐀𝐓𝐈𝐎𝐍 𝐀𝐍𝐃 𝐑𝐀𝐍𝐊 𝐈𝐍𝐒𝐏𝐄𝐂𝐓𝐈𝐎𝐍",
-      "summary": "𝐃𝐀𝐈𝐋𝐘 𝐅𝐎𝐑𝐌𝐀𝐓𝐈𝐎𝐍 𝐀𝐍𝐃 𝐑𝐀𝐍𝐊 𝐈𝐍𝐒𝐏𝐄𝐂𝐓𝐈𝐎𝐍\n23 DECEMBER 2026\nPersonnel of the Titay Municipal Fire Station conducted its Daily Formation and Rank Inspection on December 23, 2026, to reinforce discipline, professionalism, proper grooming, and adherence to the prescribed uniform standards among personnel.\nThe activity also served as an opportunity to disseminate important reminders, strengthen teamwork, and ensure operational readiness in the performance of duties and responsibilities.\nThe activity was conducted under the leadership of SFO4 Neil P Siaron, Acting Municipal Fire Marshal.\nSerbisyong may Puso, Kaligtasan ang Panalo!\n#BFPRegionIX\n#TitayMunicipalFireStation\n#DailyFormation\n#DisiplinaAtPropesyonalismo",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp-111540694644827_1190210740188919.jpg",
-      "publishedDate": "2026-12-23T01:27:16+0000",
-      "fullContentUrl": "https://www.facebook.com/1069816735561654/posts/1190210740188919",
-      "source": "BFP Titay"
-    },
-    {
       "id": "fb-bfp2-1002128899657876_122131987821081011",
       "title": "Ipagdiwang ang Pasko at salubungin ang Bagong Taon nang ligtas! Iwasan ang ileg…",
       "summary": "Ipagdiwang ang Pasko at salubungin ang Bagong Taon nang ligtas! Iwasan ang ilegal na paputok. Walang paputok, walang disgrasya. Mas masayang selebrasyon kapag ligtas ang lahat!",
@@ -946,15 +964,6 @@
       "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp2-1002128899657876_122131691109081011.jpg",
       "publishedDate": "2026-12-19T23:58:25+0000",
       "fullContentUrl": "https://www.facebook.com/reel/1904853743888598/",
-      "source": "BFP RIX CRS Titay"
-    },
-    {
-      "id": "fb-bfp2-1002128899657876_122131391997081011",
-      "title": "HOUSE-TO-HOUSE FIRE SAFETY SURVEY",
-      "summary": "HOUSE-TO-HOUSE FIRE SAFETY SURVEY\n\nIN PHOTOS || On December 18, 2026, personnel of the Titay Municipal Fire Station conducted a house-to-house fire safety survey at Palomoc, Titay, Zamboanga Sibugay. The activity aimed to assess household fire safety conditions, identify potential fire hazards, and raise awareness among residents on proper fire prevention practices and safety precautions to help prevent fire incidents.\n\nThe activity was conducted under the leadership of SFO4 Neil P Siaron, Acting Municipal Fire Marshal.\n\nFor emergencies, call 911 or the Titay MFS hotline at 0965-509-0944.",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp2-1002128899657876_122131391997081011.jpg",
-      "publishedDate": "2026-12-18T06:10:00+0000",
-      "fullContentUrl": "https://www.facebook.com/122120351655081011/posts/122131391997081011",
       "source": "BFP RIX CRS Titay"
     },
     {
