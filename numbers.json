@@ -1,5 +1,5 @@
 {
-  "version": "1.0.236",
+  "version": "1.0.237",
   "hotlines": [
     {
       "Hotline": "BFP",
@@ -33,6 +33,13 @@
     }
   ],
   "advertisements": [
+    {
+      "id": "fb-751559508033473_122207724764935139",
+      "title": "Semento na ang dalan (Road going to Purok",
+      "description": "Semento na ang dalan (Road going to Purok \nBuntod-Recodo)\n\nDasig Titay with Mayora DONRIO Martinez-Castillo.❤️\n\n#DASIGTITAY",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-751559508033473_122207724764935139.jpg",
+      "targetUrl": "https://www.facebook.com/reel/1079279291866515/"
+    },
     {
       "id": "fb-751559508033473_122207614832935139",
       "title": "Happy New Year Titayanons!🎇",
@@ -200,16 +207,27 @@
       "description": "GOVERNOR’S NIGHT 2026 | TITAY MUNICIPAL PARK💜🫰\n\nDaghang Salamat Governor Ann!💜\n\n#DASIGTITAY",
       "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-751559508033473_122205285290935139.jpg",
       "targetUrl": "https://www.facebook.com/reel/2989309811440467/"
-    },
-    {
-      "id": "fb-751559508033473_122205279392935139",
-      "title": "Laag na Titayanons! All set for tonight!❤️🫰",
-      "description": "Laag na Titayanons! All set for tonight!❤️🫰\n\n#GOVERNORSNIGHT\n#DASIGTITAY",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-751559508033473_122205279392935139.jpg",
-      "targetUrl": "https://www.facebook.com/reel/1941602063860145/"
     }
   ],
   "newsArticles": [
+    {
+      "id": "fb-bfp-111540694644827_1201191639090829",
+      "title": "DAILY FORMATION",
+      "summary": "DAILY FORMATION \nOn January 02, 2027, personnel of the Titay Municipal Fire Station conducted its Daily Formation and Rank Inspection to reinforce discipline, professionalism, accountability, and operational readiness among personnel.\nThe activity also served as an opportunity to remind everyone to remain vigilant, especially during the holiday season, and to continue providing prompt and efficient emergency response and fire protection services to the community.\nStay alert. Stay disciplined. Serve with commitment!\nFor emergencies, call 911 or the Titay MFS hotline at 0965-509-0944.",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp-111540694644827_1201191639090829.jpg",
+      "publishedDate": "2027-01-02T01:12:01+0000",
+      "fullContentUrl": "https://www.facebook.com/1069816735561654/posts/1201191639090829",
+      "source": "BFP Titay"
+    },
+    {
+      "id": "fb-bfp-111540694644827_1224650859981683",
+      "title": "𝗗𝗔𝗜𝗟𝗬 𝗠𝗢𝗥𝗡𝗜𝗡𝗚 𝗔𝗖𝗧𝗜𝗩𝗜𝗧𝗬 was conducted by Titay Municipal Fir…",
+      "summary": "𝗗𝗔𝗜𝗟𝗬 𝗠𝗢𝗥𝗡𝗜𝗡𝗚 𝗔𝗖𝗧𝗜𝗩𝗜𝗧𝗬 was conducted by Titay Municipal Fire Station personnel today 02 January 2027 (SATURDAY) headed by SFO4 Neil P Siaron, Acting Municipal Fire Marshal.\n\nThe activity includes: \n🔥 Physical Conditioning Exercise\n🔥 Cleaning of AOR/Fire Engine\n🔥 Skills Enhancement\nThis is purposely done to exhibit personnel's active preparation in case of emergency and fire calls.\n𝗗𝗜𝗦𝗖𝗟𝗔𝗜𝗠𝗘𝗥: Please note no copyright infringement is intended, and I do not own nor claim to own any of the original song used in this video.\n#SaPagiwasSaSunogDikaNagiisa \n#EverydayIsFirePreventionDay \n#FireSafetyTips\nOperasyon Nueve\nBfp Zamboanga Sibugay PO",
+      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp-111540694644827_1224650859981683.jpg",
+      "publishedDate": "2027-01-01T21:41:05+0000",
+      "fullContentUrl": "https://www.facebook.com/1069816735561654/videos/1224650859981683",
+      "source": "BFP Titay"
+    },
     {
       "id": "fb-bfp-111540694644827_1200710455805614",
       "title": "TITAY MFS STRENGTHENS COMMUNITY FOOD SECURITY THROUGH DASIG PROGRAM",
@@ -244,15 +262,6 @@
       "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp-111540694644827_1200663322476994.jpg",
       "publishedDate": "2027-01-01T13:02:48+0000",
       "fullContentUrl": "https://www.facebook.com/1069816735561654/posts/1200663322476994",
-      "source": "BFP Titay"
-    },
-    {
-      "id": "fb-bfp-111540694644827_1200660452477281",
-      "title": "Titay Municipal Fire Station conducted an information and education campaign th…",
-      "summary": "Titay Municipal Fire Station conducted an information and education campaign through recorida and firetruck visibility in Poblacion, Titay, Zamboanga Sibugay, on December 25, 2026 promoting firecracker safety and encouraging the public to celebrate the holiday season responsibly and avoid firecracker-related injuries and fire incidents.",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp-111540694644827_1200660452477281.jpg",
-      "publishedDate": "2027-01-01T13:00:20+0000",
-      "fullContentUrl": "https://www.facebook.com/1069816735561654/posts/1200660452477281",
       "source": "BFP Titay"
     },
     {
@@ -803,15 +812,6 @@
       "publishedDate": "2026-12-26T06:37:48+0000",
       "fullContentUrl": "https://www.facebook.com/1621772776625649/posts/1763473592455566",
       "source": "PNP Titay"
-    },
-    {
-      "id": "fb-bfp-111540694644827_1193703516506308",
-      "title": "Merry Christmas and a Happy New Year!",
-      "summary": "Merry Christmas and a Happy New Year!\n\nAs we celebrate this season of joy, love, and new beginnings, may every home be filled with peace, happiness, and good health.\n\nLet us make this holiday season memorable for the right reasons. Celebrate responsibly, stay vigilant, and always make fire safety a priority.\n\nMay we welcome the New Year with renewed hope and brighter beginnings.\n\nHave a Safe and Fire-Free Holiday Season!\n\nWarmest greetings from SFO4 Neil P Siaron, Acting Municipal Fire Marshal.\n\nNo Community Left Behind.",
-      "imageUrl": "https://raw.githubusercontent.com/shadowtech1970/dasig_titay/main/images/fb-bfp-111540694644827_1193703516506308.jpg",
-      "publishedDate": "2026-12-26T05:01:00+0000",
-      "fullContentUrl": "https://www.facebook.com/1069816735561654/posts/1193703516506308",
-      "source": "BFP Titay"
     },
     {
       "id": "fb-bfp2-1002128899657876_122132158155081011",
